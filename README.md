@@ -57,15 +57,11 @@ shani-website/
 
 - Feature descriptions, download links, and comparison data live in `index.html`.
 - Styling changes go in `assets/css/`.
-- Interactive behaviour (mobile nav, counters, version display) lives in `assets/js/script.js`.
+- Interactive behaviour (mobile nav and counters) lives in `assets/js/script.js`.
 
 ## Conventions
 
-- **Version lockstep:** `assets/js/script.js`'s `VERSION` must match the version
-  strings hardcoded in `index.html` (JSON-LD `softwareVersion`/`datePublished`,
-  download labels, ISO/SHA256/ASC filenames) and the "Signed ISOs" row in
-  `../RELEASES.md`. Bump all at once — grep for the current version string,
-  don't assume.
+- **ISO releases:** link to `downloads.shani.dev` for edition and channel selection. Keep release dates and filenames out of the homepage.
 - **Images:** hero backgrounds and screenshots use `.webp`; favicons and PWA
   icons stay `.png` (broad OS-level format support). Social-crawler meta tags
   (`og:image`/`twitter:image`) deliberately keep `.jpg` — link-preview crawlers

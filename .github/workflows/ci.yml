@@ -5,11 +5,13 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'assets/js/**'
       - '.github/workflows/ci.yml'
   pull_request:
     branches: [main]
     paths:
       - 'index.html'
+      - 'assets/js/**'
       - '.github/workflows/ci.yml'
   workflow_dispatch: {}
 
@@ -21,7 +23,7 @@ jobs:
       require-sri: false
 
   local-checks:
-    name: Sitemap & version lockstep
+    name: Sitemap and download links
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -31,31 +33,15 @@ jobs:
       - name: sitemap.xml well-formed
         run: python3 -c "import xml.etree.ElementTree as ET; ET.parse('sitemap.xml'); print('sitemap.xml OK')"
 
-      # Version lockstep (roadmap #4): assets/js/script.js's VERSION constant
-      # must match every hardcoded release string in index.html. The
-      # script.js comment says "update VERSION and DATE" — the DATE is
-      # derived from VERSION by convention, so VERSION is the single source
-      # of truth, and index.html's download filenames / meta tags must track
-      # it. A bump that misses index.html is exactly the silent drift this
-      # check exists to catch.
-      - name: Version lockstep (script.js VERSION vs index.html)
+      - name: Keep release links on the downloads page
         run: |
-          ver=$(grep -oE "const VERSION = '[0-9]+\.[0-9]+\.[0-9]+'" assets/js/script.js | grep -oE "[0-9]+\.[0-9]+\.[0-9]+")
-          if [ -z "$ver" ]; then
-            echo "::error::no VERSION constant found in assets/js/script.js"
+          if rg -n 'signed_shanios-[a-z]+-[0-9]{4}\.[0-9]{2}\.[0-9]{2}-x86_64\.iso|data-download=' index.html assets/js; then
+            echo "::error::Use the downloads page for ISO links instead of pinning release files on the homepage."
             exit 1
           fi
-          echo "script.js VERSION: $ver"
-          # Every release string in index.html must equal $ver. Download
-          # filenames and the JSON-LD softwareVersion are the canonical
-          # places; anything else is a different (wrong) version.
-          bad=$(grep -oE "[0-9]{4}\.[0-9]{2}\.[0-9]{2}" index.html | sort -u | grep -vxF "$ver" || true)
-          if [ -n "$bad" ]; then
-            echo "::error::index.html has release strings not matching script.js VERSION ($ver):"
-            echo "$bad"
-            exit 1
-          fi
-          echo "OK: all release strings in index.html match script.js VERSION ($ver)"
+          for edition in gnome plasma niri; do
+            grep -Fq "href=\"https://downloads.shani.dev/#${edition}\"" index.html
+          done
 
   security:
     name: Security

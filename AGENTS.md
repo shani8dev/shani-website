@@ -102,9 +102,7 @@ confirm any `integrity=` (SRI) hash matches the pinned file's real content
 hash silently blocks the resource with no visible error unless you check
 the console.
 
-If you touch the version string referenced in `assets/js/script.js`,
-confirm it still matches the top-level `RELEASES.md` — the two are meant
-to stay in lockstep and nothing currently checks that automatically.
+The homepage links to `downloads.shani.dev` for current ISO releases.
 
 ## Required verification for a change
 
@@ -127,8 +125,6 @@ node --check assets/js/script.js
 # If you touched a CDN <script>/<link> tag's integrity= hash:
 openssl dgst -sha384 -binary <file> | openssl base64 -A
 
-# If you touched the version string, confirm lockstep:
-grep -o "2026\.[0-9.]*" index.html assets/js/script.js ../RELEASES.md
 ```
 
 ## Audit-verified known issues (confirmed present)
@@ -158,25 +154,7 @@ grep -o "2026\.[0-9.]*" index.html assets/js/script.js ../RELEASES.md
   closed. Not a unique outlier, one of a real cluster. Needs
   the maintainer to pick what license this content is under, not
   something to guess and add.
-- **Version string lockstep — the top-level `RELEASES.md` reference IS
-  real, corrected back after two separate passes wrongly debunked it.**
-  Both earlier "no such file exists" claims ran `find`/`git log --all`
-  scoped to *this* git repo only — `RELEASES.md` lives one directory up,
-  at `/home/shrinivaskumbhar/Documents/shani/RELEASES.md` (the workspace
-  root that holds this repo as a sibling checkout, not inside it), so a
-  repo-scoped search would never find it. Confirmed live:
-  `../RELEASES.md` exists and its "Signed ISOs (gnome + plasma)" row
-  reads `2026.05.18` — currently in lockstep with this repo's own
-  version string below. The actual lockstep is `assets/js/script.js`'s
-  `VERSION = '2026.05.18'` against the
-  same literal string hardcoded in several places in `index.html`
-  (JSON-LD `softwareVersion`/`datePublished`, both download-section
-  version labels, and every `.iso`/`.sha256`/`.asc` filename in the
-  verify/flash shell command examples) — currently all consistent at
-  `2026.05.18`, confirmed via grep across the whole file. If you bump the
-  release, grep for `2026.05.18` (or whatever the current value is) and
-  update every occurrence, not just `script.js`'s `VERSION` constant.
-- **CI status — corrected, was stale.** `.github/workflows/ci.yml` runs on every push/PR touching `index.html`: html5lib strict parse (0 parser errors), SRI verification on every `integrity=` CDN resource, sitemap.xml well-formedness, and a version-lockstep check that requires every release string in `index.html` to match `assets/js/script.js`'s `VERSION` constant (roadmap #4). Plus a shared secrets scan job. Adopted `shani-ci-commons` templates 2026-09-20.
+- **ISO releases.** The homepage delegates edition and channel selection to `downloads.shani.dev`. CI rejects dated ISO links and checks the edition links.
 - **Heading hierarchy break — FIXED (superseding the stale note this replaces).** `index.html`'s Founder card now correctly uses `<h3>Founder</h3>` nested under the "About the Platform" `<h2>`, alongside its sibling `<h3>` cards — confirmed by direct read, not present as a bare `<h2>` anymore.
 - **Unoptimized hero background image — FIXED.** `assets/images/saturn-x.png` (1.9MB, the single largest concrete Core Web Vitals/LCP lever in this repo — a CSS background, always loads on first paint, can't use `loading="lazy"`) converted to `assets/images/saturn-x.webp` via Pillow (`quality=82, method=6`): 1907KB → 543KB, 72% smaller. `assets/css/style.css:511`'s `.hero-section` background swapped to reference the `.webp` directly (no `<picture>`/`image-set()` fallback ladder — WebP has been supported by every evergreen browser including Safari since 2020, and a straight swap matches this repo's existing "no build step, keep it simple" convention). Verified by actually loading the page in a browser (not just checking file sizes): screenshot shows no visible compression artifacts, zero console errors, zero CSP/network failures. The original `.png` was kept in the repo (not deleted) in case it's needed as a design source; only the CSS reference changed.
 - **Large screenshots without modern format — FIXED.** `assets/images/plasma-screenshot.jpg` (1.3MB) and `assets/images/gnome-screenshot.jpg` (already `loading="lazy"`, also used as `og:image`/`twitter:image`) converted to `.webp` the same way: plasma 1282KB → 174KB (86% smaller), gnome 175KB → 140KB. Both `<img>` tags (`index.html`, Download section) wrapped in `<picture>` with a `<source type="image/webp">` + the original `.jpg` as the `<img>` fallback — real progressive enhancement here (unlike the CSS background) since `<picture>`/`<source>` costs nothing extra to support non-WebP clients correctly. Verified live in a browser via `img.currentSrc`/`naturalWidth`/`complete` after scrolling each into view (both loaded the `.webp` at full 1920×1080 resolution, not just "file exists") and a visual screenshot at full quality. **`og:image`/`twitter:image` meta tags deliberately left pointing at the original `.jpg`, not swapped to `.webp`** — social-platform link-preview crawlers (Facebook, X/Twitter, LinkedIn) don't content-negotiate the way browsers do via `<picture>`, and WebP support among them is inconsistent even now; changing those specific tags risked breaking link previews for a save that doesn't matter at that file size.
@@ -220,7 +198,7 @@ source alone.
 
 ## Cross-repo impact — check before calling a fix complete
 
-Brand CSS and related JS claims are the **opposite** here: this repo shares **no** `sw.js`, brand CSS, or nav/content-fetch JS with the other web repos (audit-verified 2026-09-17). This is a single-page marketing site; the "shared files across four web repos" concern does not apply — updates to those files in `shani-docs`/`shani-blog` do NOT need to be mirrored here. The other cross-repo sync surface is the version string: this repo's `assets/js/script.js`/`index.html` version must stay in lockstep with the workspace-root `../RELEASES.md`'s "Signed ISOs" row (see "Audit-verified known issues" above — this really does exist one directory up, outside this git repo, which is why two earlier passes wrongly declared it missing).
+Brand CSS and related JS claims are the **opposite** here: this repo shares **no** `sw.js`, brand CSS, or nav/content-fetch JS with the other web repos (audit-verified 2026-09-17). This is a single-page marketing site; the "shared files across four web repos" concern does not apply — updates to those files in `shani-docs`/`shani-blog` do NOT need to be mirrored here. The downloads page at `downloads.shani.dev` uses the published ISO release pointers.
 
 ## Where things are documented
 
@@ -262,7 +240,6 @@ Based on a full scan of the garuda clones mapped against shani — **29 repos** 
 
 5. **robots.txt, sitemap.xml, and CSP — DEPLOYED (2026-09-17).** Superseded: commit `1608af6` (2026-08-29) committed and pushed all three (robots.txt + sitemap.xml + the CSP meta tag in `index.html`); verified live — `https://shani.dev/robots.txt` serves real content and `curl https://shani.dev/` returns the CSP meta tag. The earlier "not yet deployed" finding #5 is closed.
 
-6. **Version string lockstep** — `assets/js/script.js`'s `VERSION` must match the version strings hardcoded in `index.html` (JSON-LD `softwareVersion`/`datePublished`, download section labels, ISO/SHA256/ASC filenames). Currently all consistent at `2026.05.18`. If you bump the release, grep for the version and update every occurrence, not just the `VERSION` constant.
 
 ### 🔍 Re-Scan Findings (2026-09-17)
 
