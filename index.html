@@ -210,7 +210,36 @@
     <section id="desktop" class="section desktop-showcase" aria-labelledby="desktop-title">
       <div class="container">
         <h2 class="section-title" id="desktop-title">Explore Shani Shell</h2>
-        <p class="section-intro">Niri is the AI desktop: Shani Shell brings Kundali, Chronoa, onboarding, layouts, Files, Software, a terminal, and more to a scrolling Wayland desktop. Open apps and find files from one launcher, or switch to a layout that fits your screen. <a href="https://blog.shani.dev/post/2026-11-29-release-notes/">Read the November 29 release notes</a>.</p>
+        <p class="section-intro">Shani Shell gives the Niri edition a scrolling desktop, a launcher for apps and files, and layouts for desktops, tablets, and handhelds. It comes with everyday apps, system utilities, accessibility tools, and the Chronoa assistant. <a href="https://blog.shani.dev/post/2026-11-29-release-notes/">Read the November 29 release notes</a>.</p>
+        <section class="desktop-apps" id="desktop-apps" aria-labelledby="desktop-apps-title">
+          <h3 id="desktop-apps-title">Built-in apps and tools</h3>
+          <div class="desktop-apps-grid">
+            <div class="desktop-apps-group">
+              <h4>Files and productivity</h4>
+              <p>Files, Text Editor, Notes, Tasks, Calendar, Clocks, Calculator, Dictionary, Translate, Paste history, Archive Manager</p>
+            </div>
+            <div class="desktop-apps-group">
+              <h4>Photos, media, and documents</h4>
+              <p>Image Viewer, Photos, Camera, Document Viewer, Document Scanner, PDF Signer, Media Player, Podcasts, Voice Recorder, Video Trimmer, Converter, Teleprompter</p>
+            </div>
+            <div class="desktop-apps-group">
+              <h4>Communication and sharing</h4>
+              <p>Calls, Messages, Contacts, Devices, Nearby Share, Mail, Feeds, IRC, Cloud sync, Background</p>
+            </div>
+            <div class="desktop-apps-group">
+              <h4>Desktop and accessibility</h4>
+              <p>Settings, Tour, Screenshot, Screen Recorder, Color Picker, Screen Ruler, Lens, Magnifier, Live Captions, Characters, Fonts</p>
+            </div>
+            <div class="desktop-apps-group">
+              <h4>System and development</h4>
+              <p>Software, Containers, Services, Disks, Disk Usage, Backup, System Monitor, Logs, Network Tools, Remote Hosts, Database browser, Passwords and Keys, Authenticator</p>
+            </div>
+            <div class="desktop-apps-group">
+              <h4>Personal tools and AI</h4>
+              <p>Weather, Maps, Health, Kundali, Models, Studio</p>
+            </div>
+          </div>
+        </section>
         <div class="showcase-grid">
           <article class="showcase-panel">
             <figure>
@@ -221,9 +250,9 @@
               <figcaption>Files · Desktop development session</figcaption>
             </figure>
             <div class="showcase-panel-copy">
-              <h3>Everyday apps, built in</h3>
-              <p>Preview files without opening a separate app, pick up where you left off in Media Player, and manage the desktop from Settings.</p>
-              <a href="https://github.com/shani8dev/shani-shell">Explore Shani Shell on GitHub</a>
+              <h3>Files</h3>
+              <p>Browse folders from the places sidebar and preview files as you go.</p>
+              <a href="https://blog.shani.dev/post/2026-11-29-niri-release/">See the Niri desktop tour</a>
             </div>
           </article>
           <article class="showcase-panel">
@@ -257,15 +286,8 @@
           <article class="showcase-panel showcase-chronoa">
             <div class="showcase-panel-copy">
               <h3>Chronoa</h3>
-              <p>Talk or type to find files, transcribe audio, or ask for help with a desktop task. Configure a local model to keep inference on your machine and use approvals to control what the assistant can do. Chronoa ships as three packages — engine, GTK, and TUI — with a terminal <code>chronoa</code> command. AI models are a separate layer, so the base image is about 40% smaller.</p>
+              <p>Talk or type to find files, transcribe audio, or ask for help with a desktop task. Configure a local model to run inference on your machine and use approvals to control what the assistant can do. Open Chronoa in Shani Shell or run <code>chronoa</code> in a terminal.</p>
               <a href="https://github.com/shani8dev/shani-chronoa">Explore Chronoa on GitHub</a>
-            </div>
-          </article>
-          <article class="showcase-panel showcase-chronoa">
-            <div class="showcase-panel-copy">
-              <h3>Kundali</h3>
-              <p>Panchang with muhurtas, Choghadiya, and planetary hours, plus three Indian chart styles. Saved charts surface hard-day notices so you can plan ahead.</p>
-              <a href="https://github.com/shani8dev/shani-shell">Explore Shani Shell on GitHub</a>
             </div>
           </article>
         </div>
@@ -1485,7 +1507,7 @@
           </article>
           <article class="download-card" id="download-niri">
             <h3>Niri</h3>
-            <p>The AI desktop: Shani Shell, Kundali, Chronoa, onboarding, layouts, Files, Software, and a terminal. KeePassXC opens <code>.kdbx</code> password files.</p>
+            <p>A scrolling desktop with Shani Shell, built-in apps, adaptable layouts, and Chronoa. <a href="#desktop-apps">Browse the built-in apps</a>.</p>
             <a href="https://downloads.shani.dev/#niri" class="btn btn-download btn-download-strong">Niri downloads</a>
           </article>
         </div>
