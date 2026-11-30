@@ -4251,19 +4251,6 @@ img, video, iframe, svg { max-width: 100%; height: auto; }
   color: #d5cce5;
 }
 
-/* A phone screenshot is 412x915: give it a portrait frame rather than the
-   shared 16:9 showcase panel, which squeezed it into a narrow strip. */
-.showcase-phone {
-  aspect-ratio: 412 / 915;
-  max-width: 24rem;
-  margin-inline: auto;
-}
-
-.showcase-phone img {
-  height: 100%;
-  object-fit: cover;
-}
-
 .showcase-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -4276,12 +4263,11 @@ img, video, iframe, svg { max-width: 100%; height: auto; }
 
 .showcase-panel figure > a {
   display: block;
-  aspect-ratio: 16 / 9;
 }
 
-.showcase-panel figure img {
-  height: 100%;
-  object-fit: contain;
+.showcase-phone > a {
+  max-width: 24rem;
+  margin-inline: auto;
 }
 
 .showcase-panel-copy {
