@@ -4286,11 +4286,6 @@ img, video, iframe, svg { max-width: 100%; height: auto; }
   text-underline-offset: 0.2em;
 }
 
-.showcase-chronoa {
-  display: flex;
-  align-items: center;
-}
-
 .desktop-apps {
   margin-block: 0 2rem;
 }
