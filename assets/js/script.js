@@ -432,3 +432,38 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 });
+
+// ---- Downloads FAB: one button, a small list of the editions ---------------
+// Without JavaScript it is a link to the downloads page; with it, it opens the
+// list (Niri, KDE Plasma, GNOME) instead of three buttons crowding the corner.
+(function () {
+  const btn = document.querySelector('.fab-download');
+  const menu = document.getElementById('fab-menu');
+  if (!btn || !menu) return;
+  // a disclosure (a button showing a list of links), not a popup menu:
+  // aria-expanded + aria-controls, no aria-haspopup
+  btn.setAttribute('role', 'button');
+  btn.setAttribute('aria-expanded', 'false');
+  const setOpen = (open, focusMenu) => {
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open && focusMenu) {
+      const first = menu.querySelector('a');
+      if (first) first.focus();
+    }
+  };
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    setOpen(menu.hidden, e.detail === 0);   // keyboard activation: focus the first edition
+  });
+  btn.addEventListener('keydown', (e) => {
+    if (e.key === ' ') { e.preventDefault(); setOpen(menu.hidden, true); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !menu.hidden) { setOpen(false); btn.focus(); }
+  });
+  document.addEventListener('click', (e) => {
+    if (!menu.hidden && !e.target.closest('.fab-downloads')) setOpen(false);
+  });
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+})();
