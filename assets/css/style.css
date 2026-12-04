@@ -2122,7 +2122,7 @@ details.about-card > summary h3 {
 /* =====================================================
  * FLOATING ACTION BUTTONS (Back to top + Downloads)
  * ===================================================== */
-.fab-group {
+.fbtn-group {
   position: fixed;
   bottom: 30px;
   right: 30px;
@@ -2139,14 +2139,14 @@ details.about-card > summary h3 {
   transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
-body.scrolled .fab-group {
+body.scrolled .fbtn-group {
   opacity: 1;
   pointer-events: auto;
   transform: translateY(0);
 }
 
 /* Individual FAB */
-.fab {
+.fbtn {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2167,14 +2167,14 @@ body.scrolled .fab-group {
   overflow: hidden;
 }
 
-.fab i {
+.fbtn i {
   font-size: 1.1rem;
   flex-shrink: 0;
   width: 46px;
   text-align: center;
 }
 
-.fab .fab-label {
+.fbtn .fbtn-label {
   overflow: hidden;
   max-width: 0;
   opacity: 0;
@@ -2183,19 +2183,19 @@ body.scrolled .fab-group {
 }
 
 /* Expand label on hover */
-.fab:hover {
+.fbtn:hover {
   width: auto;
   min-width: 46px;
   padding-right: 1rem;
 }
 
-.fab:hover .fab-label {
+.fbtn:hover .fbtn-label {
   max-width: 160px;
   opacity: 1;
 }
 
 /* Back to top — primary orange */
-.fab-top {
+.fbtn-top {
   /* dark, so the coral Downloads button is the one that stands out (and white
      on the coral was 2.50:1) */
   background: var(--dark);
@@ -2203,33 +2203,33 @@ body.scrolled .fab-group {
   border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
-.fab-top:hover {
+.fbtn-top:hover {
   background: var(--secondary);
   box-shadow: 0 6px 20px rgba(124, 58, 237, 0.45);
   transform: translateY(-3px);
 }
 
 /* Downloads: one button, a small list of the editions */
-.fab-downloads {
+.fbtn-downloads {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
 }
 
-.fab-download {
+.fbtn-download {
   background: var(--primary);
   color: var(--on-primary);   /* white on the coral is 2.50:1; this is 7.3:1 */
 }
 
-.fab-download:hover,
-.fab-download[aria-expanded="true"] {
+.fbtn-download:hover,
+.fbtn-download[aria-expanded="true"] {
   background: #ff9468;
   box-shadow: 0 6px 20px rgba(255, 127, 80, 0.45);
   transform: translateY(-3px);
 }
 
-.fab-menu {
+.fbtn-menu {
   position: absolute;
   right: 0;
   bottom: calc(100% + 0.6rem);
@@ -2244,9 +2244,9 @@ body.scrolled .fab-group {
   backdrop-filter: blur(14px);
 }
 
-.fab-menu[hidden] { display: none; }
+.fbtn-menu[hidden] { display: none; }
 
-.fab-menu a {
+.fbtn-menu a {
   display: flex;
   flex-direction: column;
   gap: 0.1rem;
@@ -2258,19 +2258,19 @@ body.scrolled .fab-group {
   justify-content: center;
 }
 
-.fab-menu a:hover,
-.fab-menu a:focus-visible {
+.fbtn-menu a:hover,
+.fbtn-menu a:focus-visible {
   background: rgba(255, 127, 80, 0.16);
   outline: none;
 }
 
-.fab-menu-name { font-weight: 600; font-size: 0.92rem; }
-.fab-menu-note { font-size: 0.75rem; opacity: 0.7; }
+.fbtn-menu-name { font-weight: 600; font-size: 0.92rem; }
+.fbtn-menu-note { font-size: 0.75rem; opacity: 0.7; }
 
 @media (max-width: 480px) {
-  .fab-group { bottom: 18px; right: 16px; gap: 0.5rem; }
-  .fab { height: 42px; width: 42px; padding: 0; }
-  .fab i { font-size: 1rem; }
+  .fbtn-group { bottom: 18px; right: 16px; gap: 0.5rem; }
+  .fbtn { height: 42px; width: 42px; padding: 0; }
+  .fbtn i { font-size: 1rem; }
 }
 
 /* Hero Screenshot */
@@ -4119,9 +4119,9 @@ img[loading="lazy"].loaded {
 
 /* FAB group — smaller on mobile */
 @media (max-width: 480px) {
-  .fab { width: 42px; height: 42px; font-size: 0.9rem; }
-  .fab i { width: 42px; }
-  .fab-label { display: none; }
+  .fbtn { width: 42px; height: 42px; font-size: 0.9rem; }
+  .fbtn i { width: 42px; }
+  .fbtn-label { display: none; }
 }
 
 /* Opportunity / enterprise cards — single col on mobile */

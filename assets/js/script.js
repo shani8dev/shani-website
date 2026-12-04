@@ -437,8 +437,8 @@ document.addEventListener('DOMContentLoaded', () => {
 // Without JavaScript it is a link to the downloads page; with it, it opens the
 // list (Niri, KDE Plasma, GNOME) instead of three buttons crowding the corner.
 (function () {
-  const btn = document.querySelector('.fab-download');
-  const menu = document.getElementById('fab-menu');
+  const btn = document.querySelector('.fbtn-download');
+  const menu = document.getElementById('fbtn-menu');
   if (!btn || !menu) return;
   // a disclosure (a button showing a list of links), not a popup menu:
   // aria-expanded + aria-controls, no aria-haspopup
@@ -463,7 +463,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Escape' && !menu.hidden) { setOpen(false); btn.focus(); }
   });
   document.addEventListener('click', (e) => {
-    if (!menu.hidden && !e.target.closest('.fab-downloads')) setOpen(false);
+    if (!menu.hidden && !e.target.closest('.fbtn-downloads')) setOpen(false);
   });
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
 })();
