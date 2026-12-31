@@ -118,6 +118,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (link.pathname === location.pathname && !link.hash && location.pathname !== '/') {
       link.classList.add('active');
       link.setAttribute('aria-current', 'page');
+      // a page listed under More: its button shows it too
+      link.closest('.nav-dropdown')?.querySelector('.nav-more-btn')?.classList.add('active');
     }
   });
 

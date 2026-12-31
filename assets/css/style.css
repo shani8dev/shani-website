@@ -4408,3 +4408,17 @@ img, video, iframe, svg { max-width: 100%; height: auto; }
   .footer-content { grid-template-columns: minmax(220px, 1fr) 2.6fr; }
   .footer-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
 }
+
+.nowrap { white-space: nowrap; }
+
+/* The comparison on a phone: a real table again (the rule for tables in text
+   made it a block, sized by its longest line), narrow enough that the Shani OS
+   column is whole on the first screen, with the row names staying in view. */
+@media (max-width: 768px) {
+  .compare-table { display: table; width: 100%; max-width: none; overflow: visible; min-width: 1000px; }
+  .compare-table:not(:has(th:nth-child(5))) { min-width: 620px; }
+  .compare-table .compare-feature-col {
+    position: sticky; left: 0; z-index: 1;
+    width: 104px; min-width: 104px; background: #1d1433;
+  }
+}
