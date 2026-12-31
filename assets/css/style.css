@@ -4399,3 +4399,12 @@ img, video, iframe, svg { max-width: 100%; height: auto; }
   .footer-brand { flex: 0 0 auto; }
 }
 .btn-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+
+/* the end of a page: where to go next */
+.next-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1.5rem; }
+
+/* four groups of links side by side; two and two where that is too narrow */
+@media (min-width: 1025px) {
+  .footer-content { grid-template-columns: minmax(220px, 1fr) 2.6fr; }
+  .footer-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+}

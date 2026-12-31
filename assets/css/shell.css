@@ -361,3 +361,8 @@ kbd {
 @media (prefers-reduced-motion: reduce) {
   .sh-btn, .sh-swatches button { transition: none; }
 }
+
+/* the page's own sections; the header above is the whole site's */
+.shell-page .sh-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 1.5rem; }
+.shell-page .sh-jump a { padding: 0.5rem 1rem; border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 999px; color: var(--light); font-size: 0.95rem; }
+.shell-page .sh-jump a:hover, .shell-page .sh-jump a:focus-visible { border-color: var(--primary); color: var(--primary); }

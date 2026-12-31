@@ -28,10 +28,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=pages-20261231b" />
-  <link rel="stylesheet" href="/assets/css/shell.css?v=20261231" />
-  <script src="/assets/js/script.js?v=pages-20261231b" defer></script>
-  <script src="/assets/js/shell.js?v=20261231b" defer></script>
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261231c" />
+  <link rel="stylesheet" href="/assets/css/shell.css?v=20261231c" />
+  <script src="/assets/js/script.js?v=20261231c" defer></script>
+  <script src="/assets/js/shell.js?v=20261231c" defer></script>
   <title>Shani Shell — a whole desktop from one shell | Shani OS</title>
 </head>
 <body class="shell-page">
@@ -39,25 +39,84 @@
 
 <header class="header">
   <div class="container header-container">
+
     <a href="/" class="logo" aria-label="Shani OS Home">
       <img src="/assets/images/logo.svg" alt="Shani OS">
     </a>
+
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
       <span class="menu-icon"></span>
     </button>
+
     <nav class="nav" aria-label="Primary Navigation">
       <ul class="nav-list">
-        <li><a href="#tour" class="nav-link"><i class="fas fa-compass"></i> Tour</a></li>
-        <li><a href="#keys" class="nav-link"><i class="fas fa-keyboard"></i> Keys</a></li>
-        <li><a href="#not-yet" class="nav-link"><i class="fas fa-list-check"></i> Not yet</a></li>
-        <li><a href="#get" class="nav-link nav-download-cta"><i class="fas fa-download"></i> Get it</a></li>
+
+        <li><a href="/features/" class="nav-link"><i class="fas fa-star"></i> Features</a></li>
+        <li><a href="/shell/" class="nav-link"><i class="fas fa-desktop"></i> Desktop</a></li>
+        <li><a href="/compare/" class="nav-link"><i class="fas fa-scale-balanced"></i> Compare</a></li>
+        <li><a href="/install/" class="nav-link"><i class="fas fa-screwdriver-wrench"></i> Install</a></li>
+
+        <!-- More dropdown -->
+        <li class="nav-dropdown">
+          <button class="nav-link nav-more-btn" aria-expanded="false" aria-haspopup="true">
+            <i class="fas fa-ellipsis"></i> More
+            <i class="fas fa-chevron-down nav-chevron"></i>
+          </button>
+          <ul class="nav-dropdown-menu" role="menu">
+            <li role="none"><a href="/#how" class="nav-dropdown-item" role="menuitem"><i class="fas fa-gears"></i> How updates work</a></li>
+            <li role="none"><a href="/#usecases" class="nav-dropdown-item" role="menuitem"><i class="fas fa-users"></i> Who it's for</a></li>
+            <li role="none"><a href="/#faq" class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-question"></i> Questions</a></li>
+            <li role="none"><a href="/enterprise/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-building"></i> Enterprise &amp; OEM</a></li>
+            <li role="none"><a href="/about/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-info"></i> About &amp; roadmap</a></li>
+            <li role="none"><a href="/about/#support" class="nav-dropdown-item" role="menuitem"><i class="fas fa-hand-holding-heart"></i> Support the project</a></li>
+            <li role="none"><a href="https://blog.shani.dev" class="nav-dropdown-item" role="menuitem" target="_blank" rel="noopener"><i class="fas fa-newspaper"></i> Blog</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="/#download" class="nav-link nav-download-cta">
+            <i class="fas fa-download"></i> Download Free
+          </a>
+        </li>
+
+        <!-- External icon links -->
         <li class="nav-divider-item"></li>
-        <li><a href="/" class="nav-link nav-icon-link" aria-label="Shani OS home"><i class="fas fa-house"></i><span class="nav-icon-label">Shani OS</span></a></li>
-        <li><a href="https://docs.shani.dev" target="_blank" rel="noopener" class="nav-link nav-icon-link" aria-label="Docs"><i class="fas fa-book"></i><span class="nav-icon-label">Docs</span></a></li>
-        <li><a href="https://github.com/shani8dev/shani-shell" target="_blank" rel="noopener" class="nav-link nav-icon-link" aria-label="Shani Shell on GitHub"><i class="fab fa-github"></i><span class="nav-icon-label">GitHub</span></a></li>
-        <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener" class="nav-link nav-icon-link" aria-label="Community"><i class="fab fa-telegram"></i><span class="nav-icon-label">Community</span></a></li>
+
+        <li>
+          <a href="https://docs.shani.dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="Docs">
+            <i class="fas fa-book"></i>
+            <span class="nav-icon-label">Docs</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://wiki.shani.dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="Wiki">
+            <i class="fas fa-book-open"></i>
+            <span class="nav-icon-label">Wiki</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://github.com/shani8dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+            <span class="nav-icon-label">GitHub</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://t.me/shani8dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="Community">
+            <i class="fab fa-telegram"></i>
+            <span class="nav-icon-label">Community</span>
+          </a>
+        </li>
+
       </ul>
     </nav>
+
   </div>
 </header>
 
@@ -80,6 +139,14 @@
       <figcaption>Every picture on this page is a real session of the shell — the one its 1800+ live checks run in.</figcaption>
     </figure>
   </section>
+
+  <nav class="sh-wrap sh-jump" aria-label="On this page">
+    <a href="#tour">Tour</a>
+    <a href="#apps">Apps</a>
+    <a href="#keys">Keys</a>
+    <a href="#not-yet">Not yet</a>
+    <a href="https://github.com/shani8dev/shani-shell" target="_blank" rel="noopener">Source</a>
+  </nav>
 
   <!-- what it is, in four facts -->
   <section class="sh-facts" aria-label="Shani Shell in four facts">
@@ -388,37 +455,52 @@
           <img src="/assets/images/about.svg" alt="Shani OS" width="100" height="40" />
           <p>The Immutable OS Platform</p>
           <p style="font-size:0.78rem; opacity:0.55; margin-top:0.4rem;">Open Source · Zero Telemetry · No Ads · Built in India 🇮🇳 · Built for the World</p>
+          <p style="font-size:0.78rem; opacity:0.4; margin-top:0.25rem; font-family: serif;">भारत में बनाया गया · स्वतंत्र और मुक्त स्रोत</p>
         </div>
         <div class="footer-links">
           <div class="footer-group">
             <h2>Shani OS</h2>
             <ul>
-              <li><a href="/#how">How It Works</a></li>
               <li><a href="/features/">Features</a></li>
+              <li><a href="/shell/">Desktop tour</a></li>
+              <li><a href="/compare/">Compare</a></li>
+              <li><a href="/#how">How updates work</a></li>
+              <li><a href="/#usecases">Who it's for</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Get it</h2>
+            <ul>
               <li><a href="/#download">Download</a></li>
-              <li><a href="/#faq">FAQ</a></li>
-            </ul>
-          </div>
-          <div class="footer-group">
-            <h2>Shani Shell</h2>
-            <ul>
-              <li><a href="#tour">Tour</a></li>
-              <li><a href="#keys">Keys</a></li>
-              <li><a href="#not-yet">Not yet</a></li>
-              <li><a href="https://github.com/shani8dev/shani-shell" target="_blank" rel="noopener">Source</a></li>
-            </ul>
-          </div>
-          <div class="footer-group">
-            <h2>Resources</h2>
-            <ul>
+              <li><a href="/install/">Install guide</a></li>
+              <li><a href="/#faq">Questions</a></li>
               <li><a href="https://docs.shani.dev" target="_blank" rel="noopener">Documentation</a></li>
-              <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener">Telegram Community</a></li>
+              <li><a href="https://wiki.shani.dev" target="_blank" rel="noopener">Wiki</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Project</h2>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/about/#roadmap">Roadmap</a></li>
+              <li><a href="/enterprise/">Enterprise &amp; OEM</a></li>
+              <li><a href="/about/#support">Support the project</a></li>
+              <li><a href="https://blog.shani.dev" target="_blank" rel="noopener">Blog</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Talk to us</h2>
+            <ul>
+              <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener">Telegram community</a></li>
+              <li><a href="https://github.com/shani8dev" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="mailto:librewish@gmail.com">Email</a></li>
             </ul>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
         <p>© 2024–<span id="copyright-year"></span> Shrinivas Vishnu Kumbhar · Shani OS · Open Source · Made in India 🇮🇳</p>
+        <p style="margin-top:0.35rem; font-size:0.78rem; opacity:0.55;">Community edition is and will always be free. No ads, no tracking, no telemetry.</p>
       </div>
     </div>
   </footer>

@@ -112,26 +112,14 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* =====================================================
-   *  ACTIVE NAV LINK (INTERSECTION OBSERVER)
+   *  WHERE YOU ARE: the header's link to this page
    * ==================================================== */
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
-
-  if (sections.length && navLinks.length) {
-    let lastActiveId = null;
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const id = entry.target.id;
-        if (lastActiveId === id) return;
-        lastActiveId = id;
-        navLinks.forEach(link =>
-        link.classList.toggle('active', link.getAttribute('href') === `#${id}`)
-        );
-      });
-    }, { rootMargin: '-25% 0px -65% 0px', threshold: 0 });
-    sections.forEach(s => observer.observe(s));
-  }
+  document.querySelectorAll('.nav-list a[href^="/"]').forEach(link => {
+    if (link.pathname === location.pathname && !link.hash && location.pathname !== '/') {
+      link.classList.add('active');
+      link.setAttribute('aria-current', 'page');
+    }
+  });
 
   /* =====================================================
    *  INSTALLATION SECTION TOGGLE

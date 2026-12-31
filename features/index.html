@@ -3,24 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <script>document.documentElement.classList.add("js")</script>
+  <script>document.documentElement.classList.add("js");
+  // a section that has its own page now keeps its old address
+  (function () { var m = {"compare":"/compare/"}; var h = location.hash.slice(1); if (m[h]) location.replace(m[h]); })();</script>
 
-  <meta name="description" content="Everything Shani OS does out of the box — atomic updates and rollback, security, privacy, gaming, containers — and an honest comparison with Windows, macOS and other Linux systems." />
+  <meta name="description" content="Everything Shani OS does out of the box — atomic updates and rollback, security, privacy, gaming, containers." />
   <meta name="author" content="Shrinivas Vishnu Kumbhar" />
   <meta name="keywords" content="Shani OS, Immutable Linux, atomic updates, blue-green deployment, AppArmor, Landlock, Secure Boot, TPM2, LUKS2 argon2id, GPG verified, Waydroid, Podman, reliable OS, secure Linux, enterprise Linux, OEM ready, made in India Linux, no telemetry Linux, hibernation Linux, gaming Linux, VR Linux" />
   <meta name="robots" content="index, follow" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self'; connect-src 'self' https://downloads.shani.dev" />
   <link rel="canonical" href="https://shani.dev/features/" />
-  <meta property="og:title" content="Features &amp; comparison — Shani OS" />
-  <meta property="og:description" content="Everything Shani OS does out of the box — atomic updates and rollback, security, privacy, gaming, containers — and an honest comparison with Windows, macOS and other Linux systems." />
+  <meta property="og:title" content="Shani OS features" />
+  <meta property="og:description" content="Everything Shani OS does out of the box — atomic updates and rollback, security, privacy, gaming, containers." />
   <meta property="og:image" content="https://shani.dev/assets/images/shanios-desktop-social.jpg" />
   <meta property="og:url" content="https://shani.dev/features/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Features &amp; comparison — Shani OS" />
-  <meta name="twitter:description" content="Everything Shani OS does out of the box — atomic updates and rollback, security, privacy, gaming, containers — and an honest comparison with Windows, macOS and other Linux systems." />
+  <meta name="twitter:title" content="Shani OS features" />
+  <meta name="twitter:description" content="Everything Shani OS does out of the box — atomic updates and rollback, security, privacy, gaming, containers." />
   <meta name="twitter:image" content="https://shani.dev/assets/images/shanios-desktop-social.jpg" />
-  <script src="/assets/js/script.js?v=pages-20261231b" defer></script>
+  <script src="/assets/js/script.js?v=20261231c" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
@@ -34,8 +36,8 @@
   <meta name="theme-color" content="#1a102f" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=pages-20261231b" />
-  <title>Features &amp; comparison — Shani OS</title>
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261231c" />
+  <title>Shani OS features</title>
 </head>
 <body>
   <div class="top-blessing" aria-label="Blessing">|| श्री ||</div>
@@ -55,23 +57,10 @@
     <nav class="nav" aria-label="Primary Navigation">
       <ul class="nav-list">
 
-        <li>
-          <a href="/#how" class="nav-link">
-            <i class="fas fa-gears"></i> How It Works
-          </a>
-        </li>
-
-        <li>
-          <a href="#features" class="nav-link">
-            <i class="fas fa-star"></i> Features
-          </a>
-        </li>
-
-        <li>
-          <a href="/#download" class="nav-link nav-download-cta">
-            <i class="fas fa-download"></i> Download Free
-          </a>
-        </li>
+        <li><a href="/features/" class="nav-link"><i class="fas fa-star"></i> Features</a></li>
+        <li><a href="/shell/" class="nav-link"><i class="fas fa-desktop"></i> Desktop</a></li>
+        <li><a href="/compare/" class="nav-link"><i class="fas fa-scale-balanced"></i> Compare</a></li>
+        <li><a href="/install/" class="nav-link"><i class="fas fa-screwdriver-wrench"></i> Install</a></li>
 
         <!-- More dropdown -->
         <li class="nav-dropdown">
@@ -80,17 +69,20 @@
             <i class="fas fa-chevron-down nav-chevron"></i>
           </button>
           <ul class="nav-dropdown-menu" role="menu">
-            <li role="none"><a href="/#desktop" class="nav-dropdown-item" role="menuitem"><i class="fas fa-desktop"></i> Explore the Desktop</a></li>
-            <li role="none"><a href="/shell/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-layer-group"></i> Shani Shell tour</a></li>
-            <li role="none"><a href="/#usecases"  class="nav-dropdown-item" role="menuitem"><i class="fas fa-users"></i> Who It's For</a></li>
-            <li role="none"><a href="#compare"   class="nav-dropdown-item" role="menuitem"><i class="fas fa-scale-balanced"></i> Compare</a></li>
-            <li role="none"><a href="/install/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-screwdriver-wrench"></i> Install guide</a></li>
-            <li role="none"><a href="/#faq"       class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-question"></i> FAQ</a></li>
-            <li role="none"><a href="/about/#enterprise" class="nav-dropdown-item" role="menuitem"><i class="fas fa-building"></i> Enterprise &amp; Vendors</a></li>
-            <li role="none"><a href="/about/#roadmap"   class="nav-dropdown-item" role="menuitem"><i class="fas fa-road"></i> Roadmap</a></li>
-            <li role="none"><a href="/about/"     class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-info"></i> About</a></li>
-            <li role="none"><a href="/about/#support"   class="nav-dropdown-item" role="menuitem"><i class="fas fa-hand-holding-heart"></i> Support</a></li>
+            <li role="none"><a href="/#how" class="nav-dropdown-item" role="menuitem"><i class="fas fa-gears"></i> How updates work</a></li>
+            <li role="none"><a href="/#usecases" class="nav-dropdown-item" role="menuitem"><i class="fas fa-users"></i> Who it's for</a></li>
+            <li role="none"><a href="/#faq" class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-question"></i> Questions</a></li>
+            <li role="none"><a href="/enterprise/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-building"></i> Enterprise &amp; OEM</a></li>
+            <li role="none"><a href="/about/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-info"></i> About &amp; roadmap</a></li>
+            <li role="none"><a href="/about/#support" class="nav-dropdown-item" role="menuitem"><i class="fas fa-hand-holding-heart"></i> Support the project</a></li>
+            <li role="none"><a href="https://blog.shani.dev" class="nav-dropdown-item" role="menuitem" target="_blank" rel="noopener"><i class="fas fa-newspaper"></i> Blog</a></li>
           </ul>
+        </li>
+
+        <li>
+          <a href="/#download" class="nav-link nav-download-cta">
+            <i class="fas fa-download"></i> Download Free
+          </a>
         </li>
 
         <!-- External icon links -->
@@ -232,7 +224,7 @@
                 <p><strong>LUKS2 with argon2id</strong> — full-disk encryption with a modern memory-hard key derivation function. Argon2id is specifically designed to resist GPU and ASIC brute-force attacks. Optional at install, strongly recommended for laptops.</p>
                 <p><strong>TPM2 auto-unlock</strong> — sealed LUKS keys tied to PCR (Platform Configuration Register) state. The disk unlocks automatically on trusted hardware without requiring a passphrase at every boot, while remaining locked against physical disk removal or hardware tampering. TPM data persists across blue/green OS copy switches.</p>
                 <p><strong>Secure Boot</strong> via <code>shim-signed</code>, <code>sbctl</code>, <code>mokutil</code> — verifies bootloader and kernel haven't been tampered with before the system starts.</p>
-                <p><strong>Intel ME kernel modules blacklisted</strong> — the Intel Management Engine kernel modules (<code>mei</code>, <code>mei_me</code>) are blacklisted by default, removing the OS-level communication channel to Intel ME. Note: ME firmware itself operates below the OS and cannot be fully disabled via software alone — but blacklisting the kernel modules eliminates the most accessible attack surface. This is a genuine privacy differentiator that most distributions do not do.</p>
+                <p><strong>FireWire drivers blocked</strong> — the FireWire modules are blacklisted by default. A FireWire device can read memory directly, so leaving the drivers out closes a known way into a locked machine.</p>
                 <p><strong>firewalld</strong> — active from first boot. Zone-based firewall blocking all unsolicited inbound connections.</p>
                 <p><strong>Flatpak sandboxing</strong> — user apps get only the permissions they explicitly declare. No silent access to your home directory or system services.</p>
                 <p><strong>Hardware security keys &amp; smart cards</strong> — FIDO2/U2F keys (libfido2), smart cards (opensc, ccid), and NFC (libnfc) all work out of the box. Use a YubiKey or similar for login and sudo authentication without any setup.</p>
@@ -254,7 +246,6 @@
               <div class="feature-details">
                 <p>Many operating systems — including some Linux distributions — include opt-out telemetry, crash reporters, or usage analytics that run by default. Shani OS has none of this.</p>
                 <p>No background services report your hardware, software usage, or system behaviour to any server. No identifiers are generated or transmitted. No crash data is collected without your explicit action.</p>
-                <p><strong>Intel ME kernel modules blacklisted</strong> — the Intel Management Engine kernel modules (<code>mei</code>, <code>mei_me</code>) are blacklisted, removing the OS-level communication channel to ME. Note: this prevents OS-to-ME communication but does not disable the ME firmware itself, which operates below the OS. It eliminates the most accessible attack surface without requiring a firmware modification.</p>
                 <p>The update tool (<strong>shani-deploy</strong>) connects to download servers to fetch images — but sends only what any standard HTTP download requires. No system fingerprints, hardware IDs, or usage statistics are transmitted.</p>
                 <p>Because the entire codebase is <a href="https://github.com/shani8dev" target="_blank" rel="noopener">public on GitHub</a>, these claims are verifiable. You can read every script that runs on your system. No black box, no trust-us.</p>
               </div>
@@ -816,335 +807,14 @@
       </div>
     </section>
 
-    <section id="compare" class="section compare-section">
+    <section class="section next-section">
       <div class="container">
-        <h2 class="section-title">How Shani OS Compares</h2>
-        <p class="section-intro">An honest comparison — including where others win. Coming from Windows or macOS: Shani OS never requires a reinstall to recover from a bad update, collects zero telemetry, and is completely free — things neither Windows nor macOS offer. For Linux users comparing distributions: we highlight where others genuinely beat us too.</p>
-
-        <!-- Windows / macOS comparison -->
-        <h3 class="group-title" style="margin-top:0;">vs Windows &amp; macOS</h3>
-        <div class="compare-scroll-wrapper">
-          <table class="compare-table" aria-label="Shani OS vs Windows vs macOS">
-            <thead>
-              <tr>
-                <th class="compare-feature-col">What matters to you</th>
-                <th class="compare-col col-shanios">
-                  <span class="col-badge">Shani OS</span>
-                  <span class="col-sub">Free · Open Source</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">Windows 11</span>
-                  <span class="col-sub">Microsoft · Paid</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">macOS Sequoia</span>
-                  <span class="col-sub">Apple · Requires Mac hardware</span>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="compare-feature-col"><strong>Bad update recovery</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ One reboot — always</span><small>Previous OS copy stays intact; automatic rollback on boot failure. No reinstall ever.</small></td>
-                <td><span class="cv-bad">✗ Reinstall or System Restore</span><small>Windows Update can break boot; recovery often requires USB media or reinstall</small></td>
-                <td><span class="cv-mid">Partial — Time Machine</span><small>Full system restore requires Time Machine backup + reboot into recovery</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Telemetry &amp; data collection</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Zero — verified in public code</span><small>No usage data, no crash reports, no analytics. Intel ME kernel modules blacklisted. Nothing phoning home.</small></td>
-                <td><span class="cv-bad">✗ Extensive by default</span><small>Diagnostic data, typing/inking telemetry, ad personalisation, Recall (AI screenshots). Opt-out buried in settings.</small></td>
-                <td><span class="cv-bad">✗ Significant</span><small>Usage analytics, Siri data, iCloud integration, app usage reporting sent to Apple by default</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Price</strong></td>
-                <td class="col-shanios"><span class="cv-good">Free — always</span><small>Community edition is completely free. No licence key, no subscription, no trial.</small></td>
-                <td><span class="cv-bad">₹14,999+ / $139+</span><small>Home licence required. OEM copy tied to one machine. Pro costs more.</small></td>
-                <td><span class="cv-bad">Hardware cost: ₹90,000+</span><small>macOS is free — but requires Apple hardware. Cheapest Mac starts at ~$599 / ₹89,900.</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Ads in the OS</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ None — ever</span><small>No ads anywhere in the OS or its tools.</small></td>
-                <td><span class="cv-bad">✗ Ads in Start, File Explorer, lock screen</span><small>Microsoft increasingly places sponsored content and upsell prompts throughout the UI</small></td>
-                <td><span class="cv-mid">Rare</span><small>Occasional prompts to use Apple services (iCloud, Apple TV+); no banner ads</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Your familiar apps</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Pre-installed &amp; compatible</span><small>Browser, OnlyOffice (Word/Excel/PPT), VLC, Flatpak apps from Flathub, Android apps via Waydroid. Windows apps via Bottles (pre-installed on KDE; Flathub on GNOME)</small></td>
-                <td><span class="cv-good">✓ Native Windows apps</span><small>Full Windows software ecosystem — .exe installers, Microsoft Store, Office 365</small></td>
-                <td><span class="cv-good">✓ Native Mac apps</span><small>App Store, Homebrew, most professional creative tools (Adobe, Final Cut, Logic)</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Gaming</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Full stack pre-installed</span><small>Steam + Proton, Heroic (Epic/GOG/Amazon), RetroArch, Bottles for Windows titles, NVIDIA at first boot</small></td>
-                <td><span class="cv-good">✓ Best native support</span><small>Largest library, DirectX native, anti-cheat works everywhere</small></td>
-                <td><span class="cv-bad">✗ Very limited</span><small>Small library, no DirectX, limited GPU options, no competitive anti-cheat</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Security architecture</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ 6 kernel security modules active</span><small>AppArmor, Landlock, Lockdown, Yama, Integrity, BPF — all on by default. TPM2 + Secure Boot + LUKS2 argon2id.</small></td>
-                <td><span class="cv-mid">Defender + TPM2 + Secure Boot</span><small>Good baseline; frequent vulnerability disclosures; large attack surface from app ecosystem</small></td>
-                <td><span class="cv-good">✓ Strong by default</span><small>Gatekeeper, SIP, AMFI, sandboxed apps. Tight hardware/software integration helps.</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Read-only, tamper-proof OS core</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Always — even root can't modify it</span><small>Core OS is read-only. Malware can't persist across a reboot to the other copy.</small></td>
-                <td><span class="cv-bad">✗ Writable by admin/malware</span><small>System32 modifiable by elevated processes; rootkits can persist across reboots</small></td>
-                <td><span class="cv-mid">Partial — SIP protects system dirs</span><small>System Integrity Protection blocks most changes; not fully immutable</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Hardware freedom</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Any x86-64 PC</span><small>Works on any UEFI machine — your existing hardware, no upgrade required</small></td>
-                <td><span class="cv-good">✓ Any modern PC</span><small>Wide hardware support; some older CPUs dropped with Win 11</small></td>
-                <td><span class="cv-bad">✗ Apple hardware only</span><small>Locked to Mac/MacBook. No choice of manufacturer, no upgrades on most models.</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Terminal / command line needed for daily use</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Not required</span><small>GUI for everything. A desktop notification tells you when an OS update is ready, and you install it from Settings or Shani Cassini.</small></td>
-                <td><span class="cv-good">✓ Not required</span><small>Full GUI for all common tasks</small></td>
-                <td><span class="cv-good">✓ Not required</span><small>Full GUI for all common tasks; Terminal available for power users</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Hibernation</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Works out of the box</span><small>Swapfile sized to RAM created at install. Suspend-then-hibernate also configured.</small></td>
-                <td><span class="cv-good">✓ Works</span><small>Supported; some driver/firmware issues on certain hardware</small></td>
-                <td><span class="cv-mid">Sleep-only on Apple Silicon</span><small>Traditional hibernate not available on M-series Macs; Intel Macs support it</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Open source &amp; auditable</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Fully open</span><small>Every build script, deploy tool, and signing key is public. Verify the full chain yourself.</small></td>
-                <td><span class="cv-bad">✗ Closed source</span><small>Source not available; security relies on trust in Microsoft</small></td>
-                <td><span class="cv-bad">✗ Mostly closed</span><small>Darwin kernel is open; everything above it is proprietary</small></td>
-              </tr>
-            </tbody>
-          </table>
+        <h2 class="section-title">How does it compare?</h2>
+        <p class="section-intro">Side by side with Windows and macOS, and with other Linux systems &mdash; including where they do better.</p>
+        <div class="next-actions">
+          <a href="/compare/" class="btn btn-primary"><i class="fas fa-scale-balanced"></i> See the comparison</a>
+          <a href="/#download" class="btn btn-secondary"><i class="fas fa-download"></i> Download</a>
         </div>
-        <div class="compare-caveats" style="margin-bottom:2.5rem;">
-          <i class="fas fa-circle-info"></i>
-          <div>
-            <p><strong>Where Windows wins:</strong> native gaming anti-cheat, broadest .exe app compatibility, Microsoft Office native, DirectX.</p>
-            <p><strong>Where macOS wins:</strong> Apple Silicon performance/battery, Final Cut/Logic Pro, tight hardware integration, iOS/iPad app ecosystem.</p>
-            <p>Shani OS is not trying to beat either for every use case — it's the right choice if you want a reliable, free, zero-telemetry, open-source daily driver on your existing PC hardware.</p>
-          </div>
-        </div>
-
-        <div class="compare-scroll-wrapper">
-          <table class="compare-table" aria-label="Linux distribution comparison">
-            <thead>
-              <tr>
-                <th class="compare-feature-col">Feature / Criteria</th>
-                <th class="compare-col col-shanios">
-                  <span class="col-badge">Shani OS</span>
-                  <span class="col-sub">Arch · Blue-Green</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">Traditional Linux</span>
-                  <span class="col-sub">Ubuntu / Arch / Fedora</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">Fedora Silverblue</span>
-                  <span class="col-sub">OSTree · rpm-ostree</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">Bazzite</span>
-                  <span class="col-sub">Fedora Atomic · Gaming</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">SteamOS 3</span>
-                  <span class="col-sub">Arch · Valve · Handheld</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">Vanilla OS 2</span>
-                  <span class="col-sub">Debian Sid · ABRoot</span>
-                </th>
-                <th class="compare-col">
-                  <span class="col-label">NixOS</span>
-                  <span class="col-sub">Declarative · Nix</span>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="compare-feature-col"><strong>Update mechanism</strong></td>
-                <td class="col-shanios"><span class="cv-good">Btrfs send/receive</span><small>GPG-verified send stream piped directly into the inactive @blue/@green subvolume — running system never touched</small></td>
-                <td><span class="cv-bad">Package layering</span><small>Modifies live system directly</small></td>
-                <td><span class="cv-mid">OSTree commits</span><small>rpm-ostree layering possible, adds complexity</small></td>
-                <td><span class="cv-mid">OSTree + layering</span><small>Pre-layered gaming packages on Fedora Atomic</small></td>
-                <td><span class="cv-mid">Full image swap</span><small>A/B partition, Valve-controlled, Steam Deck optimised</small></td>
-                <td><span class="cv-mid">OCI image swap</span><small>ABRoot v2 transacts between two root partitions</small></td>
-                <td><span class="cv-mid">Generation switch</span><small>Declarative rebuild via Nix</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Instant rollback</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Always available</span><small>Previous slot untouched; one reboot — same speed as normal boot. Automatic on boot failure.</small></td>
-                <td><span class="cv-bad">✗ No rollback</span><small>Manual fix or reinstall</small></td>
-                <td><span class="cv-good">✓ OSTree history</span><small>Previous commit in boot menu</small></td>
-                <td><span class="cv-good">✓ OSTree history</span><small>Up to 90 days of deployments</small></td>
-                <td><span class="cv-good">✓ A/B partition</span><small>Previous slot in boot menu</small></td>
-                <td><span class="cv-good">✓ ABRoot rollback</span><small>abroot rollback to previous OCI image</small></td>
-                <td><span class="cv-good">✓ Boot generation</span><small>Switch generations at boot</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Zero telemetry / no ads</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Verified — codebase is public</span><small>No tracking, no crash reports, no analytics — ever. Intel ME kernel modules blacklisted by default, removing OS-level ME communication. Nothing phoning home.</small></td>
-                <td><span class="cv-mid">Varies by distro</span><small>Ubuntu has had opt-out telemetry; others vary</small></td>
-                <td><span class="cv-good">✓ Minimal</span><small>Fedora opt-in countme data only</small></td>
-                <td><span class="cv-good">✓ No telemetry</span><small>Inherits Fedora Atomic defaults</small></td>
-                <td><span class="cv-bad">Steam analytics</span><small>Steam hardware survey and usage data by default</small></td>
-                <td><span class="cv-good">✓ No telemetry</span><small>Open source, no analytics</small></td>
-                <td><span class="cv-good">✓ No telemetry</span><small>Community project, no analytics</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Cryptographic image verification</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ SHA256 + GPG, public key on keyservers</span><small>Every image verified before deployment — independently auditable</small></td>
-                <td><span class="cv-bad">✗ Package checksums only</span><small>No full-image GPG signing</small></td>
-                <td><span class="cv-mid">OSTree signing</span><small>Content-addressed commits</small></td>
-                <td><span class="cv-mid">Signed container images</span><small>Inherited from Universal Blue / Fedora Atomic</small></td>
-                <td><span class="cv-mid">Valve-signed images</span><small>Closed signing, not independently auditable</small></td>
-                <td><span class="cv-mid">OCI image integrity</span><small>FsGuard checks binary integrity at boot</small></td>
-                <td><span class="cv-mid">Nix store hashes</span><small>Reproducible builds, content-addressed</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Active kernel security modules</strong></td>
-                <td class="col-shanios"><span class="cv-good">6 simultaneously active</span><small>AppArmor, Landlock, Lockdown, Yama, Integrity, BPF — all on by default. No setup required.</small></td>
-                <td><span class="cv-mid">1–2 typically</span><small>AppArmor (Ubuntu/Debian) or SELinux (Fedora/RHEL); rarely combined</small></td>
-                <td><span class="cv-mid">SELinux</span><small>One LSM; strong but not combined</small></td>
-                <td><span class="cv-mid">SELinux + Secure Boot</span><small>Inherits Fedora Atomic security defaults</small></td>
-                <td><span class="cv-mid">Limited</span><small>Valve-managed; user-configurable security is restricted</small></td>
-                <td><span class="cv-mid">FsGuard</span><small>Boot-time integrity; no kernel LSM stack by default</small></td>
-                <td><span class="cv-mid">Configurable</span><small>None by default; can be added via Nix config</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>TPM2 auto-unlock + Secure Boot</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Both included &amp; configured</span><small>TPM2 with PCR binding for passwordless LUKS unlock on trusted hardware; Secure Boot via shim/sbctl</small></td>
-                <td><span class="cv-mid">Manual setup</span><small>Possible but requires significant manual work</small></td>
-                <td><span class="cv-mid">Secure Boot ✓, TPM2 manual</span><small>Secure Boot supported; TPM2 auto-unlock requires manual setup</small></td>
-                <td><span class="cv-good">✓ Both supported</span><small>Pre-configured on Bazzite</small></td>
-                <td><span class="cv-mid">Limited</span><small>Valve-managed; limited user control</small></td>
-                <td><span class="cv-mid">Secure Boot ✓</span><small>LUKS2 at install; TPM2 integration varies</small></td>
-                <td><span class="cv-mid">Configurable</span><small>Possible via Nix options; not default</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>OEM &amp; deployment</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Core design goal</span><small>GPG-verified images, automatic boot-failure rollback, no-reimaging rollback, OEM wizard, BGRT boot logo</small></td>
-                <td><span class="cv-bad">✗ Per-device drift</span><small>No standardised image model</small></td>
-                <td><span class="cv-bad">✗ Not a focus</span><small>No OEM tooling or deployment story</small></td>
-                <td><span class="cv-bad">✗ Gaming consumer focus</span><small>Not designed for enterprise or OEM deployment</small></td>
-                <td><span class="cv-mid">Partial</span><small>Valve expanding to select OEM handhelds — not general PC OEM</small></td>
-                <td><span class="cv-mid">OEM first-setup present</span><small>Setup wizard</small></td>
-                <td><span class="cv-mid">Reproducible configs</span><small>Possible via NixOps / deploy-rs; steep setup</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Software base / release cycle</strong></td>
-                <td class="col-shanios"><span class="cv-good">Arch Linux — rolling</span><small>Always-current packages, latest kernels and drivers — no 6-month wait</small></td>
-                <td><span class="cv-mid">Varies</span><small>Rolling (Arch) or fixed release (Ubuntu/Fedora)</small></td>
-                <td><span class="cv-mid">Fedora ~6-month cycle</span><small>Fixed release cadence</small></td>
-                <td><span class="cv-mid">Fedora Atomic ~6-month</span><small>Gaming layer updated more frequently</small></td>
-                <td><span class="cv-mid">Arch — Valve-curated</span><small>Slow to land on non-Deck PC hardware</small></td>
-                <td><span class="cv-mid">Debian Sid (near-rolling)</span><small>Debian unstable branch</small></td>
-                <td><span class="cv-mid">NixOS stable / unstable</span><small>Stable = fixed; unstable = rolling</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>NVIDIA support</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Works at first boot</span><small>Drivers pre-installed; Vulkan/OpenGL included</small></td>
-                <td><span class="cv-mid">Varies</span><small>Often manual driver install needed</small></td>
-                <td><span class="cv-mid">Supported</span><small>akmod-nvidia; can be tricky on rpm-ostree</small></td>
-                <td><span class="cv-good">✓ Pre-installed</span><small>Proprietary NVIDIA drivers included and tested</small></td>
-                <td><span class="cv-bad">✗ No official support</span><small>NVIDIA not officially supported on non-Deck hardware</small></td>
-                <td><span class="cv-mid">✓ Detected at install</span><small>Installer proposes NVIDIA OCI image if GPU detected</small></td>
-                <td><span class="cv-mid">Available</span><small>nixos.config.hardware.nvidia; manual but reproducible</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Gaming stack included</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ KDE edition</span><small>Steam, Heroic, Lutris, RetroArch, Bottles, MangoHud, GameScope, vkBasalt, peripherals, VR, racing wheels, kernel tuned with 3072 Hz timers</small></td>
-                <td><span class="cv-bad">✗ Manual setup</span><small>Install and configure everything yourself</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>Install via Flatpak manually</small></td>
-                <td><span class="cv-good">✓ Primary focus</span><small>Steam Gaming Mode, handheld-optimised, HDR, VRR</small></td>
-                <td><span class="cv-good">✓ Deepest integration</span><small>Valve's Proton, Gamescope, Steam Deck hardware-optimised</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>Install via Flatpak; no gaming defaults</small></td>
-                <td><span class="cv-bad">✗ Manual setup</span><small>Possible, no gaming defaults</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Container runtimes pre-configured</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Full ecosystem with GUIs</span><small>Podman+Pods, Distrobox+BoxBuddy, LXC/LXD, Apptainer, systemd-nspawn, Nix — each with own subvolume. Plus Flatpak, Snap, AppImage for app ecosystems.</small></td>
-                <td><span class="cv-mid">Partial</span><small>Install individually as needed</small></td>
-                <td><span class="cv-mid">Toolbox / Distrobox</span><small>Podman included; others manual</small></td>
-                <td><span class="cv-mid">Distrobox + Podman</span><small>Some extras via ujust scripts</small></td>
-                <td><span class="cv-mid">Distrobox + Podman</span><small>Pre-installed from SteamOS 3.5+</small></td>
-                <td><span class="cv-mid">APX subsystems</span><small>Distrobox-based multi-distro containers via APX GUI</small></td>
-                <td><span class="cv-mid">Nix-native</span><small>Docker/Podman via config; no UI defaults</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Android apps (Waydroid)</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Pre-configured</span><small>Intel/AMD hardware-accelerated, service enabled at boot, dedicated subvolume, ARM translation included</small></td>
-                <td><span class="cv-mid">Manual install</span><small>Possible, no defaults</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>—</small></td>
-                <td><span class="cv-good">✓ Available</span><small>Setup guide; ARM translation included</small></td>
-                <td><span class="cv-bad">✗ Not available</span><small>Gaming-focused, no Android layer</small></td>
-                <td><span class="cv-good">✓ Via VSO v2</span><small>Waydroid + F-Droid, experimental</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>—</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Hibernation out of the box</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Auto-configured</span><small>Swap subvolume (CoW disabled) sized to RAM at first deployment — hibernation works without any manual setup</small></td>
-                <td><span class="cv-mid">Varies</span><small>Usually manual swapfile or partition setup required</small></td>
-                <td><span class="cv-bad">✗ Manual setup</span><small>Not configured by default</small></td>
-                <td><span class="cv-mid">Partial</span><small>Gaming-focused; hibernation not a priority</small></td>
-                <td><span class="cv-bad">✗ Not supported</span><small>Steam Deck uses suspend, not hibernate</small></td>
-                <td><span class="cv-mid">Partial</span><small>Depends on OCI image; not guaranteed</small></td>
-                <td><span class="cv-mid">Configurable</span><small>Possible via Nix options; not default</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Profile Sync Daemon (browser from RAM)</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Pre-configured</span><small>Browser profiles run from RAM — faster page loads, less SSD wear, syncs back on shutdown</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>Manual setup required</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>—</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>—</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>—</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>—</small></td>
-                <td><span class="cv-bad">✗ Not included</span><small>—</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Indian language support</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Designed in from day one</span><small>Devanagari, Tamil, Telugu + more; IBus pre-configured</small></td>
-                <td><span class="cv-mid">Available</span><small>Add-on; quality varies by distro</small></td>
-                <td><span class="cv-mid">Available</span><small>Install separately</small></td>
-                <td><span class="cv-mid">Available</span><small>Install separately</small></td>
-                <td><span class="cv-bad">Not a focus</span><small>Gaming-oriented; no i18n defaults</small></td>
-                <td><span class="cv-mid">Available</span><small>Install separately</small></td>
-                <td><span class="cv-mid">Available</span><small>Configure via Nix options</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Price</strong></td>
-                <td class="col-shanios"><span class="cv-good">Community: free</span><small>Enterprise &amp; OEM licensing available — <a href="mailto:librewish@gmail.com" style="color:var(--primary);">librewish@gmail.com</a></small></td>
-                <td><span class="cv-good">Free</span><small>—</small></td>
-                <td><span class="cv-good">Free</span><small>—</small></td>
-                <td><span class="cv-good">Free</span><small>—</small></td>
-                <td><span class="cv-good">Free</span><small>—</small></td>
-                <td><span class="cv-good">Free</span><small>—</small></td>
-                <td><span class="cv-good">Free</span><small>—</small></td>
-              </tr>
-              <tr>
-                <td class="compare-feature-col"><strong>Setup complexity</strong></td>
-                <td class="col-shanios"><span class="cv-good">Low — works out of the box</span><small>OEM wizard, all hardware configured, no post-install tuning</small></td>
-                <td><span class="cv-mid">Low to High</span><small>Depends heavily on chosen distro</small></td>
-                <td><span class="cv-mid">Moderate</span><small>New paradigm; good docs; Fedora familiarity helps</small></td>
-                <td><span class="cv-good">Low</span><small>Designed for approachable gaming setup</small></td>
-                <td><span class="cv-mid">Low (supported hardware)</span><small>Seamless on Steam Deck; PC install is community-only</small></td>
-                <td><span class="cv-mid">Moderate</span><small>New tooling (ABRoot, APX, VSO); docs maturing</small></td>
-                <td><span class="cv-bad">High — intentional</span><small>Declarative by design; steep learning curve, but reproducibility is the payoff</small></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="compare-caveats">
-          <i class="fas fa-circle-info"></i>
-          <div>
-            <p>Reflects publicly documented behaviour as of early 2026 — always check current docs before deciding.</p>
-            <p><strong>Where others win:</strong> Bazzite/SteamOS for Steam Deck. NixOS for declarative reproducibility. macOS for Apple-exclusive creative apps (Final Cut Pro, Logic Pro). Shani OS is the right fit for general hardware, rolling-release reliability, NVIDIA at first boot, and zero telemetry.</p>
-          </div>
-        </div>
-
       </div>
     </section>
 
@@ -1183,34 +853,41 @@
         </div>
         <div class="footer-links">
           <div class="footer-group">
-            <h2>Get Started</h2>
+            <h2>Shani OS</h2>
             <ul>
-              <li><a href="/#usecases">Who It's For</a></li>
-              <li><a href="/#how">How It Works</a></li>
-              <li><a href="#features">Features</a></li>
-              <li><a href="#compare">Compare</a></li>
+              <li><a href="/features/">Features</a></li>
+              <li><a href="/shell/">Desktop tour</a></li>
+              <li><a href="/compare/">Compare</a></li>
+              <li><a href="/#how">How updates work</a></li>
+              <li><a href="/#usecases">Who it's for</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Get it</h2>
+            <ul>
               <li><a href="/#download">Download</a></li>
               <li><a href="/install/">Install guide</a></li>
-              <li><a href="/shell/">Shani Shell tour</a></li>
-              <li><a href="/#faq">FAQ</a></li>
-            </ul>
-          </div>
-          <div class="footer-group">
-            <h2>Platform</h2>
-            <ul>
-              <li><a href="mailto:librewish@gmail.com">Email</a></li>
-              <li><a href="/about/#enterprise">Enterprise / OEM &amp; Vendors</a></li>
-              <li><a href="/about/#roadmap">Roadmap</a></li>
-              <li><a href="/about/">About</a></li>
-              <li><a href="/about/#support">Support</a></li>
-            </ul>
-          </div>
-          <div class="footer-group">
-            <h2>Resources</h2>
-            <ul>
-              <li><a href="https://github.com/shani8dev" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="/#faq">Questions</a></li>
               <li><a href="https://docs.shani.dev" target="_blank" rel="noopener">Documentation</a></li>
-              <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener">Telegram Community</a></li>
+              <li><a href="https://wiki.shani.dev" target="_blank" rel="noopener">Wiki</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Project</h2>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/about/#roadmap">Roadmap</a></li>
+              <li><a href="/enterprise/">Enterprise &amp; OEM</a></li>
+              <li><a href="/about/#support">Support the project</a></li>
+              <li><a href="https://blog.shani.dev" target="_blank" rel="noopener">Blog</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Talk to us</h2>
+            <ul>
+              <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener">Telegram community</a></li>
+              <li><a href="https://github.com/shani8dev" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="mailto:librewish@gmail.com">Email</a></li>
             </ul>
           </div>
         </div>

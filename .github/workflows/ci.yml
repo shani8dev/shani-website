@@ -6,12 +6,16 @@ on:
     paths:
       - '**.html'
       - 'assets/js/**'
+      - 'sitemap.xml'
+      - 'tests/**'
       - '.github/workflows/ci.yml'
   pull_request:
     branches: [main]
     paths:
       - '**.html'
       - 'assets/js/**'
+      - 'sitemap.xml'
+      - 'tests/**'
       - '.github/workflows/ci.yml'
   workflow_dispatch: {}
 
@@ -41,6 +45,9 @@ jobs:
               html5lib.HTMLParser(strict=True).parse(p.read_bytes())
               print('parses strict:', p)
           PY
+
+      - name: Pages agree (one header and footer, links land, sitemap complete)
+        run: python3 tests/check-site.py
 
       - name: sitemap.xml well-formed
         run: python3 -c "import xml.etree.ElementTree as ET; ET.parse('sitemap.xml'); print('sitemap.xml OK')"

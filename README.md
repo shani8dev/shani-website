@@ -5,7 +5,9 @@ Marketing site for Shani OS — served at [shani.dev](https://shani.dev).
 ## Structure
 
 - `index.html` — the homepage: how updates work, the desktop, who it is for, the downloads and the FAQ
-- `features/` — every feature and the comparison with Windows, macOS and other Linux systems
+- `features/` — every feature
+- `compare/` — side by side with Windows, macOS and other Linux systems
+- `enterprise/` — fleets, OEMs and partners, and how to start a pilot
 - `install/` — the five install steps and the full installation guide
 - `about/` — about, enterprise / OEM, the roadmap and support
 - `shell/` — the Shani Shell tour (its own look: `assets/css/shell.css`, `assets/js/shell.js`)
@@ -38,7 +40,7 @@ Then open `http://localhost:8000` in your browser.
 ```
 shani-website/
   index.html            # The homepage
-  features/ install/ about/ shell/   # one index.html each
+  features/ compare/ enterprise/ install/ about/ shell/   # one index.html each
   CNAME                 # shani.dev (custom domain for GitHub Pages)
   robots.txt            # Allows all crawlers; points to sitemap
   sitemap.xml           # Every page, kept by hand
@@ -61,12 +63,16 @@ shani-website/
 ## Editing Content
 
 - Each page is plain HTML with its own copy of the header and footer (no build
-  step): a nav or footer change goes into every `index.html`.
-- Feature descriptions and the comparison live in `features/index.html`; download
+  step): change them in `index.html`, then `python3 tests/check-site.py --fix`
+  copies them to every page. `python3 tests/check-site.py` alone (CI runs it)
+  checks that they match, that every link and `#section` lands, and that every
+  page is in the sitemap and reachable from the header or footer.
+- Feature descriptions live in `features/index.html`, the comparison in `compare/index.html`; download
   links in `index.html`'s `#download`; the FAQ (and its `FAQPage` JSON-LD) in `index.html`.
 - Old one-page links (`shani.dev/#compare`) still work: a small script at the top
   of `index.html` sends each moved section's id on to its page. A new id on an
-  inner page that people may link to belongs in that list.
+  inner page that people may link to belongs in that list. `features/` and
+  `about/` have one too, for the sections that became `compare/` and `enterprise/`.
 - Styling changes go in `assets/css/`.
 - Interactive behaviour (mobile nav and counters) lives in `assets/js/script.js`.
 
