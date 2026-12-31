@@ -1,6 +1,6 @@
 # shani-website
 
-Marketing site for Shanios — served at [shani.dev](https://shani.dev).
+Marketing site for Shani OS — served at [shani.dev](https://shani.dev).
 
 ## Structure
 

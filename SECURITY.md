@@ -2,7 +2,7 @@
 
 ## Trust Model
 
-`shani-website` is the marketing landing page for Shanios (`shani.dev`). It is
+`shani-website` is the marketing landing page for Shani OS (`shani.dev`). It is
 a static HTML site with no authentication, no user data collection, and no
 server-side processing.
 
@@ -26,7 +26,7 @@ server-side processing.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in any Shanios project, please report it
+If you discover a security vulnerability in any Shani OS project, please report it
 responsibly by opening a private security advisory on GitHub.
 
 Please include:
@@ -36,4 +36,4 @@ Please include:
 - Suggested fix (if any)
 
 We will acknowledge receipt within 72 hours and provide a detailed response
-within 7 days. Thank you for helping keep Shanios secure.
+within 7 days. Thank you for helping keep Shani OS secure.

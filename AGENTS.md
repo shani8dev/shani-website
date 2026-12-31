@@ -38,7 +38,7 @@ the hits in full; skip the rest.
 
 ## What this repo is
 
-The marketing site for Shanios (`shani.dev`) — plain HTML/CSS, no build
+The marketing site for Shani OS (`shani.dev`) — plain HTML/CSS, no build
 step, no admin panel or paywall (unlike `shani-blog`/`shani-docs`). Lower
 attack surface, but still real, publicly-served content.
 
@@ -53,7 +53,7 @@ If you haven't seen it work (or fail) for real, it isn't verified.
 ## Test harness: shani-testbed (use it - and improve it, never invent around it)
 
 The ecosystem's real test harness is the sibling repo **`../shani-testbed`**
-(read its `README.md` and `AGENTS.md`). It installs a real ShaniOS image with
+(read its `README.md` and `AGENTS.md`). It installs a real Shani OS image with
 the real installer, boots its slots (`systemd-nspawn`, and UEFI + TPM VMs),
 runs real deploys and rollbacks, drives GUI apps through their accessibility
 tree, and checks web pages in a real headless browser. Every command runs from

@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <script>document.documentElement.classList.add("js")</script>
 
-  <meta name="description" content="How to install Shanios: verify the ISO, write the USB drive, set up the BIOS, install, and the first boot. The full guide with every command, TPM2 and Secure Boot." />
+  <meta name="description" content="How to install Shani OS: verify the ISO, write the USB drive, set up the BIOS, install, and the first boot. The full guide with every command, TPM2 and Secure Boot." />
   <meta name="author" content="Shrinivas Vishnu Kumbhar" />
-  <meta name="keywords" content="Shanios, Immutable Linux, atomic updates, blue-green deployment, AppArmor, Landlock, Secure Boot, TPM2, LUKS2 argon2id, GPG verified, Waydroid, Podman, reliable OS, secure Linux, enterprise Linux, OEM ready, made in India Linux, no telemetry Linux, hibernation Linux, gaming Linux, VR Linux" />
+  <meta name="keywords" content="Shani OS, Immutable Linux, atomic updates, blue-green deployment, AppArmor, Landlock, Secure Boot, TPM2, LUKS2 argon2id, GPG verified, Waydroid, Podman, reliable OS, secure Linux, enterprise Linux, OEM ready, made in India Linux, no telemetry Linux, hibernation Linux, gaming Linux, VR Linux" />
   <meta name="robots" content="index, follow" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self'; connect-src 'self' https://downloads.shani.dev" />
   <link rel="canonical" href="https://shani.dev/install/" />
-  <meta property="og:title" content="Install Shanios — five steps, about 15 minutes" />
-  <meta property="og:description" content="How to install Shanios: verify the ISO, write the USB drive, set up the BIOS, install, and the first boot. The full guide with every command, TPM2 and Secure Boot." />
+  <meta property="og:title" content="Install Shani OS — five steps, about 15 minutes" />
+  <meta property="og:description" content="How to install Shani OS: verify the ISO, write the USB drive, set up the BIOS, install, and the first boot. The full guide with every command, TPM2 and Secure Boot." />
   <meta property="og:image" content="https://shani.dev/assets/images/shanios-desktop-social.jpg" />
   <meta property="og:url" content="https://shani.dev/install/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Install Shanios — five steps, about 15 minutes" />
-  <meta name="twitter:description" content="How to install Shanios: verify the ISO, write the USB drive, set up the BIOS, install, and the first boot. The full guide with every command, TPM2 and Secure Boot." />
+  <meta name="twitter:title" content="Install Shani OS — five steps, about 15 minutes" />
+  <meta name="twitter:description" content="How to install Shani OS: verify the ISO, write the USB drive, set up the BIOS, install, and the first boot. The full guide with every command, TPM2 and Secure Boot." />
   <meta name="twitter:image" content="https://shani.dev/assets/images/shanios-desktop-social.jpg" />
   <script src="/assets/js/script.js?v=pages-20261231" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -35,7 +35,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" />
   <link rel="stylesheet" href="/assets/css/style.css?v=pages-20261231" />
-  <title>Install Shanios — five steps, about 15 minutes</title>
+  <title>Install Shani OS — five steps, about 15 minutes</title>
 </head>
 <body>
   <div class="top-blessing" aria-label="Blessing">|| श्री ||</div>
@@ -44,8 +44,8 @@
 <header class="header">
   <div class="container header-container">
 
-    <a href="/" class="logo" aria-label="Shanios Home">
-      <img src="/assets/images/logo.svg" alt="Shanios">
+    <a href="/" class="logo" aria-label="Shani OS Home">
+      <img src="/assets/images/logo.svg" alt="Shani OS">
     </a>
 
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
@@ -138,16 +138,16 @@
 
     <section id="how-to-install" class="section how-to-install-section">
       <div class="container">
-        <h1 class="page-eyebrow">Install Shanios</h1>
-        <h2 class="section-title">How to Install Shanios</h2>
+        <h1 class="page-eyebrow">Install Shani OS</h1>
+        <h2 class="section-title">How to Install Shani OS</h2>
         <p class="section-intro">Five steps. About 15 minutes. No Linux experience required.</p>
 
         <div class="hti-warning">
           <i class="fas fa-triangle-exclamation"></i>
           <div>
-            <strong>Shanios needs its own dedicated drive — it cannot share a drive with Windows or another OS.</strong><br>
+            <strong>Shani OS needs its own dedicated drive — it cannot share a drive with Windows or another OS.</strong><br>
             The installer will erase the entire selected drive and set it up automatically. It creates a small boot area and uses the rest of the drive for the OS, your files, and apps — all managed for you. You don't need to partition anything yourself.<br><br>
-            <span style="opacity:0.85;">Need to keep Windows? Use a <strong>second drive</strong> for Shanios. At startup, press <kbd>F12</kbd> (or your laptop's boot key) to choose which drive to boot from.</span>
+            <span style="opacity:0.85;">Need to keep Windows? Use a <strong>second drive</strong> for Shani OS. At startup, press <kbd>F12</kbd> (or your laptop's boot key) to choose which drive to boot from.</span>
           </div>
         </div>
 
@@ -163,7 +163,7 @@ sha256sum -c "$iso.sha256"
 
 gpg --keyserver keys.openpgp.org --recv-keys 7B927BFFD4A9EAAA8B666B77DE217F3DA8014792
 gpg --verify "$iso.asc" "$iso"</code></pre>
-              <p style="font-size:0.82rem;opacity:0.65;margin-top:0.4rem;">SHA256 and GPG signature files are linked next to the download button. If checksum matches, the file is intact. GPG verification confirms it was signed by the Shanios project key.</p>
+              <p style="font-size:0.82rem;opacity:0.65;margin-top:0.4rem;">SHA256 and GPG signature files are linked next to the download button. If checksum matches, the file is intact. GPG verification confirms it was signed by the Shani OS project key.</p>
             </div>
           </div>
 
@@ -198,7 +198,7 @@ gpg --verify "$iso.asc" "$iso"</code></pre>
             <div class="hti-step-num">4</div>
             <div class="hti-step-body">
               <h3>Boot from USB &amp; install</h3>
-              <p>Press <kbd>F12</kbd> at startup → select your USB → choose <strong>Install Shanios</strong> → follow the installer (~10–15 min). Select your target drive — <strong>it will be fully wiped.</strong></p>
+              <p>Press <kbd>F12</kbd> at startup → select your USB → choose <strong>Install Shani OS</strong> → follow the installer (~10–15 min). Select your target drive — <strong>it will be fully wiped.</strong></p>
               <p style="font-size:0.82rem;opacity:0.65;margin-top:0.4rem;">Optional: enable LUKS2 full-disk encryption during install (recommended for laptops).</p>
             </div>
           </div>
@@ -207,7 +207,7 @@ gpg --verify "$iso.asc" "$iso"</code></pre>
             <div class="hti-step-num">5</div>
             <div class="hti-step-body">
               <h3>First boot &amp; updates</h3>
-              <p>Shanios configures everything automatically on first boot — hardware, drivers, hibernation. Just wait for your desktop to appear.</p>
+              <p>Shani OS configures everything automatically on first boot — hardware, drivers, hibernation. Just wait for your desktop to appear.</p>
               <p>To update the OS anytime:</p>
               <pre><code>sudo shani-deploy</code></pre>
               <p style="font-size:0.82rem;opacity:0.65;margin-top:0.4rem;">A desktop notification tells you when an update is ready. Your running system is never touched during the update.</p>
@@ -225,7 +225,7 @@ gpg --verify "$iso.asc" "$iso"</code></pre>
                 <li>The security key file is at the root of the EFI partition — select it</li>
                 <li>Confirm and reboot, then go back into BIOS and re-enable Secure Boot</li>
               </ol>
-              <p style="font-size:0.82rem;opacity:0.65;">Missed the prompt? You can enroll from the installed system instead — see the full installation guide below. Skip entirely if you're happy leaving Secure Boot disabled — Shanios works either way.</p>
+              <p style="font-size:0.82rem;opacity:0.65;">Missed the prompt? You can enroll from the installed system instead — see the full installation guide below. Skip entirely if you're happy leaving Secure Boot disabled — Shani OS works either way.</p>
             </div>
           </div>
 
@@ -243,7 +243,7 @@ gpg --verify "$iso.asc" "$iso"</code></pre>
     <section id="installation" class="section install-section">
       <div class="container">
         <h2 class="section-title">Installation Guide</h2>
-        <p class="section-intro">Installing Shanios takes about 15 minutes. Everything you need is below.</p>
+        <p class="section-intro">Installing Shani OS takes about 15 minutes. Everything you need is below.</p>
 
         <div class="install-content">
           <h3>System Requirements</h3>
@@ -262,7 +262,7 @@ gpg --verify "$iso.asc" "$iso"</code></pre>
             <li>Disable Fast Boot</li>
             <li>Disable <strong>Secure Boot</strong> for installation (optional — re-enable it after install if desired; the USB will guide you through a one-time key enrollment on first boot). The enrolled key persists across all future updates.</li>
             <li>Set SATA mode to AHCI</li>
-            <li>Enable UEFI boot — <strong>legacy/CSM BIOS mode is not supported.</strong> Shanios requires a UEFI system.</li>
+            <li>Enable UEFI boot — <strong>legacy/CSM BIOS mode is not supported.</strong> Shani OS requires a UEFI system.</li>
             <li>Enable virtualization (Intel VT-x or AMD-V) — required for VMs (GNOME Boxes, virt-manager) and hardware-accelerated containers such as Waydroid, both pre-installed</li>
             <li>Enable TPM 2.0 if present (for passwordless LUKS unlock via TPM2 auto-unlock)</li>
           </ul>
@@ -275,12 +275,12 @@ sha256sum -c "$iso.sha256" &amp;&amp;
 sudo dd bs=4M if="$iso" of=/dev/sdX status=progress oflag=sync
 sync</code></pre>
           <p>Replace <code>/dev/sdX</code> with your actual USB device (e.g. <code>/dev/sdb</code>). Set <code>iso</code> to the filename you downloaded.</p>
-          <p><strong>Important:</strong> Do not use Ventoy — its ISO mounting method conflicts with Shanios's bootloader. Use Balena Etcher or Rufus instead.</p>
+          <p><strong>Important:</strong> Do not use Ventoy — its ISO mounting method conflicts with Shani OS's bootloader. Use Balena Etcher or Rufus instead.</p>
 
           <h3>Installation Steps</h3>
           <ol>
             <li>Boot from USB (<kbd>F12</kbd>, <kbd>F2</kbd>, or <kbd>Del</kbd> at startup)</li>
-            <li>Select "Install Shanios" from the boot menu</li>
+            <li>Select "Install Shani OS" from the boot menu</li>
             <li>Choose language, timezone, and keyboard layout</li>
             <li>Select target drive — <strong>the entire drive will be used.</strong> The installer creates its own partition layout and wipes the selected drive. Use a dedicated drive.</li>
             <li>Enable LUKS2 full-disk encryption if desired (strongly recommended for laptops — uses argon2id key derivation)</li>
@@ -289,7 +289,7 @@ sync</code></pre>
           </ol>
 
           <h3>First Boot &amp; Initial Deployment</h3>
-          <p>On first boot after installation, Shanios completes its setup: the OEM wizard runs, hardware is detected and configured, and your desktop is ready. The swapfile, disk layout, and both OS copies are all prepared by the installer before first boot — nothing heavy runs in the background on your first session. Just log in and use it.</p>
+          <p>On first boot after installation, Shani OS completes its setup: the OEM wizard runs, hardware is detected and configured, and your desktop is ready. The swapfile, disk layout, and both OS copies are all prepared by the installer before first boot — nothing heavy runs in the background on your first session. Just log in and use it.</p>
 
           <h3>OS Updates</h3>
           <pre><code>sudo shani-deploy                  # Update (stable channel, default)
@@ -322,17 +322,17 @@ fwupdmgr update       # Hardware firmware (BIOS, NVMe, SSD, peripherals — via 
             <li>Confirm and reboot, then go into BIOS and re-enable Secure Boot</li>
           </ol>
 
-          <p><strong>After installation — from the installed system:</strong> if you missed the prompt during install, you can enroll from your running Shanios desktop. The installed system's key is at a different path.</p>
+          <p><strong>After installation — from the installed system:</strong> if you missed the prompt during install, you can enroll from your running Shani OS desktop. The installed system's key is at a different path.</p>
 
           <details class="card-expand" style="margin-top:1rem;">
             <summary style="font-size:0.85rem;">Technical details — for advanced users</summary>
             <div style="margin-top:0.75rem; font-size:0.875rem; line-height:1.7;">
-              <p>Shanios uses two separate <strong>MOK keys</strong> (Machine Owner Keys) depending on the context:</p>
+              <p>Shani OS uses two separate <strong>MOK keys</strong> (Machine Owner Keys) depending on the context:</p>
               <ul style="margin:0.4rem 0 0.75rem 1.25rem; line-height:1.8;">
                 <li><strong>ISO / live USB:</strong> <code>MOK.der</code> is at the <strong>EFI partition root</strong> (<code>/</code>) — placed there by the ISO build so MokManager can find it on first boot from the USB</li>
                 <li><strong>Installed system:</strong> <code>MOK.der</code> is at <code>/boot/efi/EFI/BOOT/MOK.der</code>; the private key is at <code>/etc/secureboot/keys/MOK.key</code> — never written to the EFI partition. The installer places these alongside shim and MokManager.</li>
               </ul>
-              <p>Modern UEFI Secure Boot normally only trusts keys from Microsoft and your motherboard manufacturer. Shim (<code>BOOTX64.EFI</code>, pre-signed by Microsoft) always loads, then checks for your enrolled MOK to verify the Shanios bootloader and kernel before launching them.</p>
+              <p>Modern UEFI Secure Boot normally only trusts keys from Microsoft and your motherboard manufacturer. Shim (<code>BOOTX64.EFI</code>, pre-signed by Microsoft) always loads, then checks for your enrolled MOK to verify the Shani OS bootloader and kernel before launching them.</p>
 
               <p><strong>Option A — enroll from the live ISO at first boot (recommended)</strong><br>
               UEFI loads <code>BOOTX64.EFI</code> (shim). Shim detects the key is not yet enrolled and launches <strong>MokManager</strong> (<code>mmx64.efi</code>) automatically:</p>
@@ -361,13 +361,13 @@ mokutil --list-enrolled | grep -i shani</code></pre>
             <div class="install-dualboot-warning__icon"><i class="fas fa-triangle-exclamation"></i></div>
             <div>
               <strong>Dual-boot on the same drive is not supported.</strong><br>
-              Shanios uses its own partitioning — the installer wipes the entire selected drive and creates its own layout (a 1 GB EFI partition + a single Btrfs root partition). There is no option to shrink or share partitions with an existing OS. Custom partition tables are not supported.<br><br>
-              <strong>To dual-boot with Windows or another OS:</strong> install Shanios on a <em>separate physical drive</em>. Both drives coexist without interfering. At startup, press <kbd>F12</kbd> (or your motherboard's boot selection key) to choose which drive to boot from. Shanios uses systemd-boot and will only show its own entries — it will not auto-detect other drives.
+              Shani OS uses its own partitioning — the installer wipes the entire selected drive and creates its own layout (a 1 GB EFI partition + a single Btrfs root partition). There is no option to shrink or share partitions with an existing OS. Custom partition tables are not supported.<br><br>
+              <strong>To dual-boot with Windows or another OS:</strong> install Shani OS on a <em>separate physical drive</em>. Both drives coexist without interfering. At startup, press <kbd>F12</kbd> (or your motherboard's boot selection key) to choose which drive to boot from. Shani OS uses systemd-boot and will only show its own entries — it will not auto-detect other drives.
             </div>
           </div>
 
           <ul>
-            <li><strong>Dedicated drive required:</strong> The Shanios installer uses the entire selected drive — it creates two partitions: a 1 GB EFI partition (FAT32) and a single Btrfs root partition that contains everything else. The two OS copies (@blue/@green) are Btrfs subvolumes inside that root partition, not separate partitions. Dual-booting on the same drive is not supported. If you need to keep another OS, install Shanios on a separate physical drive and use BIOS boot selection (<kbd>F12</kbd>) to choose.</li>
+            <li><strong>Dedicated drive required:</strong> The Shani OS installer uses the entire selected drive — it creates two partitions: a 1 GB EFI partition (FAT32) and a single Btrfs root partition that contains everything else. The two OS copies (@blue/@green) are Btrfs subvolumes inside that root partition, not separate partitions. Dual-booting on the same drive is not supported. If you need to keep another OS, install Shani OS on a separate physical drive and use BIOS boot selection (<kbd>F12</kbd>) to choose.</li>
             <li><strong>Installing software:</strong> Use Flatpak, Snap, Nix, AppImages, or containers — all persist across updates in dedicated subvolumes. Note: Nix requires adding a channel once before first use (<code>nix-channel --add</code>)</li>
             <li><strong>Disk space:</strong> At least 10 GB free is needed to run an update. Use <code>sudo shani-deploy --cleanup</code> to remove old OS copy backups and cached downloads when disk space is low — safe to run at any time without affecting your running system.</li>
             <li><strong>TPM2 auto-unlock:</strong> If TPM 2.0 is present and enabled in BIOS, LUKS2 disk encryption can be configured to unlock automatically using TPM2 PCR binding — no passphrase required at boot on trusted hardware. Run <code>sudo gen-efi enroll-tpm2</code> after installation. Re-enroll after any firmware update, Secure Boot change, or MOK rotation (<code>gen-efi enroll-tpm2</code> again, then <code>gen-efi cleanup-tpm2</code> to remove stale slots). See the <a href="https://docs.shani.dev/doc/security/tpm2/" target="_blank" rel="noopener">TPM2 enrollment guide on docs.shani.dev</a> for full details.</li>
@@ -407,7 +407,7 @@ mokutil --list-enrolled | grep -i shani</code></pre>
     <div class="container">
       <div class="footer-content">
         <div class="footer-brand">
-          <img src="/assets/images/about.svg" alt="Shanios" width="100" height="40" />
+          <img src="/assets/images/about.svg" alt="Shani OS" width="100" height="40" />
           <p>The Immutable OS Platform</p>
           <p style="font-size:0.78rem; opacity:0.55; margin-top:0.4rem;">Open Source · Zero Telemetry · No Ads · Built in India 🇮🇳 · Built for the World</p>
           <p style="font-size:0.78rem; opacity:0.4; margin-top:0.25rem; font-family: serif;">भारत में बनाया गया · स्वतंत्र और मुक्त स्रोत</p>
@@ -447,7 +447,7 @@ mokutil --list-enrolled | grep -i shani</code></pre>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2024–<span id="copyright-year"></span> Shrinivas Vishnu Kumbhar · Shanios · Open Source · Made in India 🇮🇳</p>
+        <p>© 2024–<span id="copyright-year"></span> Shrinivas Vishnu Kumbhar · Shani OS · Open Source · Made in India 🇮🇳</p>
         <p style="margin-top:0.35rem; font-size:0.78rem; opacity:0.55;">Community edition is and will always be free. No ads, no tracking, no telemetry.</p>
       </div>
     </div>
