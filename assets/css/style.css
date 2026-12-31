@@ -392,6 +392,10 @@ a:hover {
     background: #1e1535;
 
     flex-direction: column;
+    /* one column that scrolls: wrapped, a tall menu went on in a second
+     * column off the side of the screen */
+    flex-wrap: nowrap;
+    justify-content: flex-start;
     align-items: stretch;
     gap: 0.15rem;
 

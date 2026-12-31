@@ -58,10 +58,10 @@ document.addEventListener('DOMContentLoaded', () => {
       document.addEventListener('touchstart', outsideTap, { passive: true });
       document.addEventListener('click', outsideTap);
 
-      // Close on any nav-link tap
-      navList.querySelectorAll('.nav-link').forEach(link => {
+      // Close when a link is followed. Not on "More", which opens its list in
+      // place, and not on touchend, which also ends a swipe that scrolls the menu.
+      navList.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => closeMenu());
-        link.addEventListener('touchend', () => closeMenu());
       });
 
       // Close on Escape
@@ -389,6 +389,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const openDropdown = () => {
       dropdownMenu.classList.add('open');
       moreBtn.setAttribute('aria-expanded', 'true');
+      // in the phone menu the list opens below the button: bring it into view
+      if (moreBtn.closest('.nav-list.active')) dropdownMenu.scrollIntoView({ block: 'nearest' });
     };
 
     moreBtn.addEventListener('click', e => {
