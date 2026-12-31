@@ -4,7 +4,7 @@ Marketing site for Shani OS — served at [shani.dev](https://shani.dev).
 
 ## Structure
 
-- `index.html` — the homepage: the desktop, the problems it solves, who it is for, how updates work, the downloads and the FAQ
+- `index.html` — the homepage: how updates work, the desktop, who it is for, the downloads and the FAQ
 - `features/` — every feature and the comparison with Windows, macOS and other Linux systems
 - `install/` — the five install steps and the full installation guide
 - `about/` — about, enterprise / OEM, the roadmap and support

@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Features &amp; comparison — Shani OS" />
   <meta name="twitter:description" content="Everything Shani OS does out of the box — atomic updates and rollback, security, privacy, gaming, containers — and an honest comparison with Windows, macOS and other Linux systems." />
   <meta name="twitter:image" content="https://shani.dev/assets/images/shanios-desktop-social.jpg" />
-  <script src="/assets/js/script.js?v=pages-20261231" defer></script>
+  <script src="/assets/js/script.js?v=pages-20261231b" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
@@ -34,7 +34,7 @@
   <meta name="theme-color" content="#1a102f" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" />
-  <link rel="stylesheet" href="/assets/css/style.css?v=pages-20261231" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=pages-20261231b" />
   <title>Features &amp; comparison — Shani OS</title>
 </head>
 <body>
@@ -700,6 +700,122 @@
       </div>
     </section>
 
+    <section id="editions" class="section desktop-showcase" aria-labelledby="every-edition-title">
+      <div class="container">
+        <h2 class="section-title" id="every-edition-title">Boot Screens and Plasma Looks</h2>
+        <p class="section-intro">The boot screens come with every edition, GNOME and KDE Plasma included. The Plasma edition has looks of its own.</p>
+        <div class="showcase-grid">
+          <article class="showcase-panel">
+            <figure>
+              <a href="/assets/images/boot-passphrase-keyboard.webp">
+                <img src="/assets/images/boot-passphrase-keyboard.webp" alt="The encrypted-disk passphrase prompt at boot with an on-screen keyboard docked below it"
+                     width="1280" height="800" loading="lazy">
+              </a>
+              <figcaption>Disk passphrase at boot · Typed on the on-screen keyboard during a test install in a virtual machine, development build</figcaption>
+            </figure>
+            <div class="showcase-panel-copy">
+              <h3>Unlock with a touchscreen</h3>
+              <p>An encrypted disk asks for its passphrase before the desktop starts. On a tablet or a laptop with a touchscreen, an on-screen keyboard in your keyboard layout comes up with it, so you can type the passphrase without a keyboard.</p>
+              <a href="https://github.com/shani8dev/shani-splash">Explore the boot splash on GitHub</a>
+            </div>
+          </article>
+          <article class="showcase-panel">
+            <figure>
+              <a href="/assets/images/boot-splash.webp">
+                <img src="/assets/images/boot-splash.webp" alt="The Shani OS boot splash: the Saturn logo with a spinner on a black screen"
+                     width="1280" height="800" loading="lazy">
+              </a>
+              <figcaption>Boot splash · Rendered in Plymouth, development build</figcaption>
+            </figure>
+            <div class="showcase-panel-copy">
+              <h3>One look from power-on to shutdown</h3>
+              <p>The logo your computer shows when it starts stays in place as the system loads, and the same screen comes back for updates, restarts, and shutdown. No scrolling text in between.</p>
+            </div>
+          </article>
+          <article class="showcase-panel">
+            <figure>
+              <a href="/assets/images/plasma-saturn-looks.webp">
+                <img src="/assets/images/plasma-saturn-looks.webp" alt="One Dolphin window shown in three bands: Saturn Dark, Saturn light and Saturn Twilight, with its right-click menu"
+                     width="1280" height="720" loading="lazy">
+              </a>
+              <figcaption>KDE Plasma in Saturn Dark, Saturn and Saturn Twilight · Rendered in a Plasma 6.8 test session</figcaption>
+            </figure>
+            <div class="showcase-panel-copy">
+              <h3>KDE Plasma, three ways</h3>
+              <p>The Plasma edition comes in Saturn Dark, Saturn light, and Saturn Twilight, which pairs light apps with a dark panel. Each window is one frosted surface, from title bar to menus, with blur behind it. GTK apps and the terminal follow whichever look you pick.</p>
+              <a href="https://github.com/shani8dev/shani-pkgbuilds/tree/main/shani-desktop-plasma">See the Plasma looks on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section pain-section">
+      <div class="container">
+        <h2 class="section-title">The Problems That Keep People on Windows. Shani OS Solves Them.</h2>
+        <p class="section-intro">These aren't Linux edge cases — they're the everyday reasons people dread updates, avoid switching, or keep reinstalling. Each one is solved by architecture, not configuration.</p>
+        <div class="pain-grid">
+          <div class="pain-card">
+            <div class="pain-quote">"An update broke my computer. I spent the whole weekend trying to fix it."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> Shani OS never touches your running system during an update — it prepares the new version in the background. If anything is wrong, your previous working system is still in the boot menu. One reboot, and you're back. No fix required.</div>
+            </details>
+          </div>
+          <div class="pain-card">
+            <div class="pain-quote">"I want to switch from Windows, but I'm scared of breaking something."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> With Shani OS, the worst case is always: reboot to undo it. Every update can be reversed with one command. Your files, settings, and apps live in separate storage that no OS update or rollback ever touches. There is no "broke and have to reinstall" — just reboot.</div>
+            </details>
+          </div>
+          <div class="pain-card">
+            <div class="pain-quote">"macOS told me my Mac is no longer supported. I have to buy new hardware just to get updates."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> Shani OS runs on any 64-bit x86 PC — including older hardware Apple stopped supporting years ago. A machine Apple calls obsolete can run a fully up-to-date, secure, rolling-release OS. No planned obsolescence. No hardware upgrade required.</div>
+            </details>
+          </div>
+          <div class="pain-card">
+            <div class="pain-quote">"My computer has been running for years and it's getting slower and weirder."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> Every Shani OS update replaces the entire OS with a clean, verified image — not patches on top of patches. There is no accumulation. Every user on the same channel runs the identical, fresh system.</div>
+            </details>
+          </div>
+          <div class="pain-card">
+            <div class="pain-quote">"I opened too many tabs and my whole system locked up. Had to hard reset."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> Shani OS includes an out-of-memory manager that runs system-wide. Under memory pressure it quietly terminates low-priority background tasks — your active work keeps running. The system stays responsive instead of freezing solid, even on 4 GB RAM.</div>
+            </details>
+          </div>
+          <div class="pain-card">
+            <div class="pain-quote">"I updated and now my dev tools are broken. I have a deadline tomorrow."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> If your dev environment lives in a Distrobox container or Nix environment, the OS updates underneath it without touching it. If you use system-level tools, rollback restores the exact previous OS state — your tools, your versions, exactly as they were. Either way, the previous working state is always one reboot away.</div>
+            </details>
+          </div>
+          <div class="pain-card">
+            <div class="pain-quote">"I'm worried an update will break something. I keep putting it off."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> Update when you're ready — rollback is always one command away. Not ready to commit? You can simulate the full update without changing anything first. Your previous OS is kept until the next update cycle.</div>
+            </details>
+          </div>
+          <div class="pain-card">
+            <div class="pain-quote">"My laptop lost power mid-update. Now I'm not sure what state it's in."</div>
+            <details class="card-expand pain-expand">
+              <summary>How Shani OS handles this</summary>
+              <div class="pain-solution"><i class="fas fa-arrow-right"></i> Shani OS blocks sleep and shutdown during an update. If power is cut anyway, your running OS is completely untouched — updates always happen in the background copy, never in the live one. Boot normally; your system is exactly as you left it.</div>
+            </details>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
     <section id="compare" class="section compare-section">
       <div class="container">
         <h2 class="section-title">How Shani OS Compares</h2>
@@ -783,7 +899,7 @@
               </tr>
               <tr>
                 <td class="compare-feature-col"><strong>Terminal / command line needed for daily use</strong></td>
-                <td class="col-shanios"><span class="cv-good">✓ Not required</span><small>GUI for everything. OS updates use one terminal command (<code>sudo shani-deploy</code>) — a desktop notification tells you when one is ready.</small></td>
+                <td class="col-shanios"><span class="cv-good">✓ Not required</span><small>GUI for everything. A desktop notification tells you when an OS update is ready, and you install it from Settings or Shani Cassini.</small></td>
                 <td><span class="cv-good">✓ Not required</span><small>Full GUI for all common tasks</small></td>
                 <td><span class="cv-good">✓ Not required</span><small>Full GUI for all common tasks; Terminal available for power users</small></td>
               </tr>
