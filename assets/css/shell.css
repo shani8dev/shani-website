@@ -1,0 +1,293 @@
+/* shani.dev/shell — the Shani Shell page. Loaded after style.css (which
+   gives the header and footer); everything here is scoped to .shell-page.
+   --accent follows the "Make it yours" swatches (assets/js/shell.js). */
+
+.shell-page {
+  --accent: #ff7f50;
+  --ink: #f4f1fb;
+  --dim: #b9b3c9;
+  --bg: #0d0a16;
+  --panel: #17121f;
+  --line: rgb(255 255 255 / 0.09);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.shell-page main a:not(.sh-btn) { color: var(--accent); }
+
+.sh-wrap { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
+.sh-narrow { width: min(760px, 100% - 2.5rem); text-align: center; }
+
+/* ---- hero ---- */
+.sh-hero {
+  padding: 9rem 0 4rem;
+  text-align: center;
+  background:
+    radial-gradient(60% 45% at 50% 100%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 70%),
+    var(--bg);
+  transition: background 0.6s;
+}
+.sh-eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.4rem;
+}
+.sh-title {
+  font-weight: 300;
+  font-size: clamp(2.1rem, 5.4vw, 4rem);
+  line-height: 1.15;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.sh-lede {
+  max-width: 40rem;
+  margin: 1.6rem auto 0;
+  color: var(--dim);
+  font-size: 1.02rem;
+  text-wrap: pretty;
+}
+.sh-ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; justify-content: center; margin-top: 2.2rem; }
+.sh-btn {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background 0.25s, color 0.25s, border-color 0.25s, translate 0.25s;
+}
+.sh-btn:hover { translate: 0 -2px; }
+.sh-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.sh-btn-solid { background: var(--accent); color: #161514; }
+.sh-btn-solid:hover { color: #161514; background: color-mix(in oklab, var(--accent) 85%, white); }
+.sh-btn-line { border: 1px solid color-mix(in oklab, var(--ink) 35%, transparent); color: var(--ink); }
+.sh-btn-line:hover { border-color: var(--accent); color: var(--accent); }
+
+.sh-hero-shot {
+  width: min(1240px, 100% - 2.5rem);
+  margin: 4rem auto 0;
+}
+.sh-hero-shot img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  box-shadow: 0 30px 90px -20px color-mix(in oklab, var(--accent) 45%, transparent), 0 20px 50px rgb(0 0 0 / 0.6);
+}
+.sh-hero-shot figcaption, .sh-screens figcaption {
+  margin-top: 0.9rem;
+  font-size: 0.8rem;
+  color: var(--dim);
+}
+
+/* ---- four facts ---- */
+.sh-facts { border-block: 1px solid var(--line); padding: 2.2rem 0; }
+.sh-fact-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.6rem;
+  text-align: center;
+}
+.sh-fact-list strong {
+  display: block;
+  font-size: 2.4rem;
+  font-weight: 300;
+  color: var(--accent);
+  line-height: 1.1;
+}
+.sh-fact-list span { font-size: 0.86rem; color: var(--dim); }
+
+/* ---- sections ---- */
+.sh-section { padding: 6rem 0 0; }
+.sh-section:last-of-type { padding-bottom: 6rem; }
+.sh-h2 {
+  font-weight: 400;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.sh-p { margin-top: 1rem; color: var(--dim); text-wrap: pretty; }
+.sh-small { font-size: 0.85rem; }
+
+.sh-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+  margin-top: 3rem;
+}
+.sh-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.6rem;
+}
+.sh-card i { color: var(--accent); font-size: 1.3rem; }
+.sh-card h3 { margin: 0.9rem 0 0.4rem; font-size: 1.02rem; font-weight: 600; }
+.sh-card p { color: var(--dim); font-size: 0.9rem; }
+
+/* ---- make it yours ---- */
+.sh-split {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 3rem;
+  align-items: center;
+}
+.sh-swatches { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.6rem; }
+.sh-swatches button {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: var(--sw);
+  cursor: pointer;
+  outline-offset: 3px;
+  transition: scale 0.2s;
+}
+.sh-swatches button:hover { scale: 1.12; }
+.sh-swatches button[aria-checked="true"] { border-color: var(--ink); box-shadow: 0 0 0 3px var(--bg) inset; }
+.sh-swatches button:focus-visible { outline: 3px solid var(--ink); }
+
+/* ---- framed shots ---- */
+.sh-frame {
+  margin: 0;
+  padding: 0.55rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.sh-frame img, .sh-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #000;
+}
+.sh-stack { display: grid; gap: 0.55rem; }
+
+/* ---- the tour: numbered rows, copy beside the picture ---- */
+.sh-kicker {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--dim);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.sh-kicker::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.sh-tour-list { list-style: none; margin-top: 1rem; }
+.sh-item {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 3rem;
+  align-items: center;
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.sh-item:nth-child(even) .sh-item-copy { order: 2; }
+.sh-num {
+  font-family: ui-monospace, "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+.sh-item h3 { font-size: 1.45rem; font-weight: 600; margin: 0.35rem 0 0.6rem; text-wrap: balance; }
+.sh-item p { color: var(--dim); font-size: 0.95rem; text-wrap: pretty; }
+
+kbd {
+  display: inline-block;
+  min-width: 1.7em;
+  padding: 0.05em 0.45em;
+  border: 1px solid color-mix(in oklab, var(--ink) 25%, transparent);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.05);
+  font: 500 0.82em/1.5 ui-monospace, "JetBrains Mono", monospace;
+  text-align: center;
+  color: var(--ink);
+}
+
+/* ---- every screen ---- */
+.sh-screens {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1.4fr;
+  gap: 1.2rem;
+  align-items: end;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+/* ---- keys ---- */
+.sh-keys {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 2.6rem;
+}
+.sh-keys li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.3rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: var(--dim);
+  font-size: 0.92rem;
+}
+.sh-caps { display: flex; gap: 0.4rem; }
+.sh-caps kbd { font-size: 0.95rem; padding: 0.3em 0.7em; }
+
+/* ---- not yet ---- */
+.sh-honest { list-style: none; margin-top: 2rem; text-align: left; display: grid; gap: 1rem; }
+.sh-honest li {
+  padding: 1.1rem 1.3rem;
+  border-left: 3px solid var(--accent);
+  background: var(--panel);
+  border-radius: 0 12px 12px 0;
+  color: var(--dim);
+  font-size: 0.92rem;
+}
+.sh-honest strong { color: var(--ink); font-weight: 600; }
+
+.sh-get {
+  background: radial-gradient(50% 60% at 50% 100%, color-mix(in oklab, var(--accent) 16%, transparent), transparent 70%);
+}
+
+/* the footer's group titles: h2 here (the page's own headings stop at h3),
+   drawn as style.css draws the homepage's */
+.shell-page .footer-group h2 { margin-bottom: 1rem; color: var(--primary); font-weight: 600; font-size: 1rem; }
+
+/* ---- narrow screens ---- */
+@media (max-width: 860px) {
+  .sh-hero { padding-top: 7rem; }
+  .sh-split, .sh-item { grid-template-columns: 1fr; gap: 1.6rem; }
+  .sh-item:nth-child(even) .sh-item-copy { order: 0; }
+  .sh-screens { grid-template-columns: 1fr; }
+  .sh-phone { max-width: 360px; margin-inline: auto; }
+}
+
+/* ---- motion: rows rise in as they scroll into view; decorative, so
+   browsers without scroll-driven animations simply show them ---- */
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes sh-rise {
+      from { opacity: 0; translate: 0 48px; }
+    }
+    .sh-item, .sh-card, .sh-keys li, .sh-screens > *, .sh-split > * {
+      animation: sh-rise auto ease-out backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sh-btn, .sh-swatches button { transition: none; }
+}

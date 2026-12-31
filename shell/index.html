@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add("js")</script>
+  <meta name="description" content="Shani Shell is the desktop of Shanios's Niri edition: one launcher for everything, 63 apps of its own, a desktop for keyboard, touch, controller and TV, and an assistant that asks before it acts." />
+  <meta name="author" content="Shrinivas Vishnu Kumbhar" />
+  <meta name="robots" content="index, follow" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self'; connect-src 'self' https://downloads.shani.dev" />
+  <link rel="canonical" href="https://shani.dev/shell/" />
+  <meta property="og:title" content="Shani Shell — a whole desktop from one shell" />
+  <meta property="og:description" content="One launcher for everything, 63 apps of its own, a desktop for keyboard, touch, controller and TV, and an assistant that asks before it acts." />
+  <meta property="og:image" content="https://shani.dev/assets/images/shell/desktop.webp" />
+  <meta property="og:url" content="https://shani.dev/shell/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shani Shell — a whole desktop from one shell" />
+  <meta name="twitter:description" content="One launcher for everything, 63 apps of its own, and an assistant that asks before it acts." />
+  <meta name="twitter:image" content="https://shani.dev/assets/images/shell/desktop.webp" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png" />
+  <link rel="shortcut icon" href="/assets/images/favicon.ico" type="image/x-icon" />
+  <link rel="manifest" href="/assets/images/site.webmanifest" />
+  <meta name="theme-color" content="#0d0a16" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=brands-20261205" />
+  <link rel="stylesheet" href="/assets/css/shell.css?v=20261231" />
+  <script src="/assets/js/script.js?v=brands-20261205" defer></script>
+  <script src="/assets/js/shell.js?v=20261231" defer></script>
+  <title>Shani Shell — a whole desktop from one shell | Shanios</title>
+</head>
+<body class="shell-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="header">
+  <div class="container header-container">
+    <a href="/" class="logo" aria-label="Shanios Home">
+      <img src="/assets/images/logo.svg" alt="Shanios">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span class="menu-icon"></span>
+    </button>
+    <nav class="nav" aria-label="Primary Navigation">
+      <ul class="nav-list">
+        <li><a href="#tour" class="nav-link"><i class="fas fa-compass"></i> Tour</a></li>
+        <li><a href="#keys" class="nav-link"><i class="fas fa-keyboard"></i> Keys</a></li>
+        <li><a href="#not-yet" class="nav-link"><i class="fas fa-list-check"></i> Not yet</a></li>
+        <li><a href="#get" class="nav-link nav-download-cta"><i class="fas fa-download"></i> Get it</a></li>
+        <li class="nav-divider-item"></li>
+        <li><a href="/" class="nav-link nav-icon-link" aria-label="Shanios home"><i class="fas fa-house"></i><span class="nav-icon-label">Shanios</span></a></li>
+        <li><a href="https://docs.shani.dev" target="_blank" rel="noopener" class="nav-link nav-icon-link" aria-label="Docs"><i class="fas fa-book"></i><span class="nav-icon-label">Docs</span></a></li>
+        <li><a href="https://github.com/shani8dev/shani-shell" target="_blank" rel="noopener" class="nav-link nav-icon-link" aria-label="Shani Shell on GitHub"><i class="fab fa-github"></i><span class="nav-icon-label">GitHub</span></a></li>
+        <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener" class="nav-link nav-icon-link" aria-label="Community"><i class="fab fa-telegram"></i><span class="nav-icon-label">Community</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- hero: calm, dark, the real desktop under it -->
+  <section class="sh-hero" aria-labelledby="sh-title">
+    <div class="sh-wrap">
+      <p class="sh-eyebrow">Shani Shell · the desktop of the Niri edition</p>
+      <h1 class="sh-title" id="sh-title">A whole desktop,<br />from one shell.</h1>
+      <p class="sh-lede">Sign in without typing, find anything from one launcher, 63 apps of its own, your phone built in, a desktop you can drive by keyboard, touch or game controller — and an assistant that asks before it acts.</p>
+      <div class="sh-ctas">
+        <a class="sh-btn sh-btn-solid" href="https://downloads.shani.dev/">Download Shanios</a>
+        <a class="sh-btn sh-btn-line" href="#tour">Take the tour</a>
+      </div>
+    </div>
+    <figure class="sh-hero-shot">
+      <img src="/assets/images/shell/desktop.webp" width="1920" height="1080" fetchpriority="high"
+           alt="The Shani Shell desktop: the bar with the Island asking a question, a text editor, a terminal showing the update slots, and the dock" />
+      <figcaption>Every picture on this page is a real session of the shell — the one its 1800+ live checks run in.</figcaption>
+    </figure>
+  </section>
+
+  <!-- what it is, in four facts -->
+  <section class="sh-facts" aria-label="Shani Shell in four facts">
+    <ul class="sh-wrap sh-fact-list">
+      <li><strong>63</strong><span>apps of its own: Files, Mail, Calendar, Maps, Games and more</span></li>
+      <li><strong>1</strong><span>shell for desktop, tablet, phone and TV</span></li>
+      <li><strong>0</strong><span>values you have to type: every setting can be picked by click</span></li>
+      <li><strong>1800+</strong><span>live checks in a real nested desktop, every change</span></li>
+    </ul>
+  </section>
+
+  <!-- the principles -->
+  <section class="sh-section sh-calm" aria-labelledby="calm-title">
+    <div class="sh-wrap sh-narrow">
+      <h2 class="sh-h2" id="calm-title">Calm by default</h2>
+      <p class="sh-p">A bar, a dock and a launcher where you expect them. Nothing runs that you did not ask for, nothing nags, and the assistant shows you what it is about to do before it does it — you allow it once, always, or not at all.</p>
+    </div>
+    <div class="sh-wrap sh-cards">
+      <article class="sh-card">
+        <i class="fas fa-hand-pointer" aria-hidden="true"></i>
+        <h3>Click, don't type</h3>
+        <p>Every value in Settings is offered as a choice. Typing is there for the custom path, never required.</p>
+      </article>
+      <article class="sh-card">
+        <i class="fas fa-shield-halved" aria-hidden="true"></i>
+        <h3>Asks before it acts</h3>
+        <p>Chronoa, the built-in assistant, can run on a local model, and every action waits for your approval.</p>
+      </article>
+      <article class="sh-card">
+        <i class="fas fa-universal-access" aria-hidden="true"></i>
+        <h3>Every control reachable</h3>
+        <p>Each button has a keyboard path and a name a screen reader can say — and a screen reader's press does what a click does.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- make it yours: the page takes the accent you pick, as the shell does -->
+  <section class="sh-section sh-yours" aria-labelledby="yours-title">
+    <div class="sh-wrap sh-split">
+      <div class="sh-split-copy">
+        <h2 class="sh-h2" id="yours-title">Make it yours</h2>
+        <p class="sh-p">Pick a colour and the whole desktop takes it — or let it follow your wallpaper. Dark, light, or each by time of day. Try it: this page follows the swatch you pick.</p>
+        <div class="sh-swatches" role="radiogroup" aria-label="Accent colour">
+          <button type="button" role="radio" aria-checked="true" aria-label="Coral" style="--sw:#ff7f50" data-accent="#ff7f50"></button>
+          <button type="button" role="radio" aria-checked="false" aria-label="Red" style="--sw:oklch(0.72 0.17 25)" data-accent="oklch(0.72 0.17 25)"></button>
+          <button type="button" role="radio" aria-checked="false" aria-label="Yellow" style="--sw:oklch(0.85 0.15 90)" data-accent="oklch(0.85 0.15 90)"></button>
+          <button type="button" role="radio" aria-checked="false" aria-label="Green" style="--sw:oklch(0.78 0.15 150)" data-accent="oklch(0.78 0.15 150)"></button>
+          <button type="button" role="radio" aria-checked="false" aria-label="Teal" style="--sw:oklch(0.78 0.11 195)" data-accent="oklch(0.78 0.11 195)"></button>
+          <button type="button" role="radio" aria-checked="false" aria-label="Blue" style="--sw:oklch(0.74 0.13 260)" data-accent="oklch(0.74 0.13 260)"></button>
+          <button type="button" role="radio" aria-checked="false" aria-label="Purple" style="--sw:oklch(0.72 0.16 300)" data-accent="oklch(0.72 0.16 300)"></button>
+          <button type="button" role="radio" aria-checked="false" aria-label="Pink" style="--sw:oklch(0.76 0.15 345)" data-accent="oklch(0.76 0.15 345)"></button>
+        </div>
+      </div>
+      <figure class="sh-frame">
+        <img src="/assets/images/shell/settings.webp" width="1600" height="900" loading="lazy"
+             alt="Settings, Personalisation: wallpaper picks for the dark and light styles, a folder for a changing wallpaper, and the desktop clock" />
+      </figure>
+    </div>
+  </section>
+
+  <!-- the tour: one surface at a time, numbered -->
+  <section class="sh-section sh-tour" id="tour" aria-labelledby="tour-title">
+    <div class="sh-wrap">
+      <h2 class="sh-kicker" id="tour-title">A tour, one surface at a time</h2>
+      <ol class="sh-tour-list">
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">01</span>
+            <h3>Sign in without typing</h3>
+            <p>Look at the camera, touch the fingerprint reader or a security key; your name and picture are already chosen. The password always works too.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/greeter.webp" width="1600" height="1028" loading="lazy" alt="The sign-in screen with the person's name and picture already picked" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">02</span>
+            <h3>The Island</h3>
+            <p>The middle of the bar grows into whatever needs you: the music playing, a timer, a call — or Chronoa asking before it acts, with Allow and Deny right there.</p>
+          </div>
+          <figure class="sh-frame"><video width="960" height="360" poster="/assets/images/shell/island-poster.webp" loading="lazy" preload="metadata" autoplay loop muted playsinline controls aria-label="The Island in the bar expanding with a question and answer buttons"><source src="/assets/images/shell/island.mp4" type="video/mp4" /><track kind="captions" src="/assets/images/shell/island.vtt" srclang="en" label="English" /></video></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">03</span>
+            <h3>One launcher for everything</h3>
+            <p>Apps, files, settings, emoji, clipboard history and sums from <kbd>Super</kbd> <kbd>Space</kbd>. Ask it something no app answers and it offers to ask Chronoa or the web.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/launcher.webp" width="1600" height="900" loading="lazy" alt="The launcher answering 'why is my laptop slow' with Ask Chronoa and a web search" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">04</span>
+            <h3>Lens</h3>
+            <p><kbd>Super</kbd> <kbd>S</kbd> and draw around anything on screen: read its text, copy it, translate it, or ask about it.</p>
+          </div>
+          <figure class="sh-frame"><video width="960" height="646" poster="/assets/images/shell/lens-poster.webp" loading="lazy" preload="metadata" autoplay loop muted playsinline controls aria-label="Lens selecting part of the screen and reading its text"><source src="/assets/images/shell/lens.mp4" type="video/mp4" /><track kind="captions" src="/assets/images/shell/lens.vtt" srclang="en" label="English" /></video></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">05</span>
+            <h3>Quick Look</h3>
+            <p><kbd>Space</kbd> on a file in Files shows it without opening an app — a video, a PDF, a picture — and the arrows walk to the next.</p>
+          </div>
+          <figure class="sh-frame"><video width="960" height="820" poster="/assets/images/shell/quicklook-poster.webp" loading="lazy" preload="metadata" autoplay loop muted playsinline controls aria-label="Quick Look previewing files one after another"><source src="/assets/images/shell/quicklook.mp4" type="video/mp4" /><track kind="captions" src="/assets/images/shell/quicklook.vtt" srclang="en" label="English" /></video></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">06</span>
+            <h3>Every workspace at once</h3>
+            <p><kbd>Super</kbd> <kbd>O</kbd> shows every workspace with its windows, live. Drag a window to another workspace, or click to go there.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/overview.webp" width="1600" height="900" loading="lazy" alt="The overview showing the workspaces with their windows" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">07</span>
+            <h3>The Ring</h3>
+            <p>A pie menu at the pointer, <kbd>Super</kbd> <kbd>X</kbd>: the things you do most, one flick away, with a mouse, a pen or a finger.</p>
+          </div>
+          <figure class="sh-frame"><video width="720" height="600" poster="/assets/images/shell/ring-poster.webp" loading="lazy" preload="metadata" autoplay loop muted playsinline controls aria-label="The Ring opening at the pointer"><source src="/assets/images/shell/ring.mp4" type="video/mp4" /><track kind="captions" src="/assets/images/shell/ring.vtt" srclang="en" label="English" /></video></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">08</span>
+            <h3>Switch windows</h3>
+            <p><kbd>Alt</kbd> <kbd>Tab</kbd> as you know it, with live tiles — and group, close or pick with the keyboard alone.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/switcher.webp" width="1600" height="900" loading="lazy" alt="The window switcher with tiles for Games, Calculator and Text Editor" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">09</span>
+            <h3>Everything, one click away</h3>
+            <p>Wi-Fi, sound, brightness, power and screen capture in the sidebar, <kbd>Super</kbd> <kbd>,</kbd> — and each status icon in the bar opens straight to its own control.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/sidebar.webp" width="1600" height="900" loading="lazy" alt="The sidebar with Wi-Fi networks, volume, brightness and power controls" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">10</span>
+            <h3>Files</h3>
+            <p>Every picture, document and download one click away, your phone and drives in the side bar, servers and cloud folders beside them.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/files.webp" width="1600" height="900" loading="lazy" alt="Files showing the Pictures folder, with places, devices and cloud folders in the side bar" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">11</span>
+            <h3>Calendar</h3>
+            <p>Month, week, day and agenda, your online calendars beside your own, time zones a click apart — and the coming week in the bar.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/calendar.webp" width="1600" height="900" loading="lazy" alt="The Calendar's December month view with today selected" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">12</span>
+            <h3>Games, and a game overlay</h3>
+            <p>Solitaire and Minesweeper of its own. In any game, <kbd>Super</kbd> <kbd>G</kbd> brings the time, the music, the volume and Do not disturb over it, without leaving.</p>
+          </div>
+          <figure class="sh-frame sh-stack">
+            <img src="/assets/images/shell/games-solitaire.webp" width="1600" height="900" loading="lazy" alt="Solitaire dealt in the Games app" />
+            <img src="/assets/images/shell/game-overlay.webp" width="1600" height="900" loading="lazy" alt="The game overlay over a full-screen game, with the clock, music controls, volume and Do not disturb" />
+          </figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">13</span>
+            <h3>A screen keyboard that knows your language</h3>
+            <p>Marathi, Hindi and more, with conjuncts typed as you would write them, word suggestions, swipe typing and emoji.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/osk.webp" width="1600" height="900" loading="lazy" alt="The screen keyboard in Marathi over the text editor" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">14</span>
+            <h3>Emergency</h3>
+            <p>Your country's emergency numbers, the people to call and your medical details — on the lock screen too, without unlocking.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/emergency.webp" width="1600" height="900" loading="lazy" alt="The Emergency window with numbers for India, two contacts and medical information" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">15</span>
+            <h3>A lock screen that still plays</h3>
+            <p>The clock, your music and an Emergency button; the camera, a finger or a key to come back in.</p>
+          </div>
+          <figure class="sh-frame"><img src="/assets/images/shell/lock.webp" width="1600" height="900" loading="lazy" alt="The lock screen with the clock, the sign-in card and the music player" /></figure>
+        </li>
+
+        <li class="sh-item">
+          <div class="sh-item-copy">
+            <span class="sh-num">16</span>
+            <h3>Chronoa, built in</h3>
+            <p>Talk or type to find files, transcribe audio, or get a desktop task done. It shows what it is about to do and waits for you.</p>
+          </div>
+          <figure class="sh-frame"><video width="960" height="744" poster="/assets/images/shell/ask-poster.webp" loading="lazy" preload="metadata" autoplay loop muted playsinline controls aria-label="Chronoa answering a question in its panel"><source src="/assets/images/shell/ask.mp4" type="video/mp4" /><track kind="captions" src="/assets/images/shell/ask.vtt" srclang="en" label="English" /></video></figure>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- every screen -->
+  <section class="sh-section" aria-labelledby="screens-title">
+    <div class="sh-wrap sh-narrow">
+      <h2 class="sh-h2" id="screens-title">One shell, every screen</h2>
+      <p class="sh-p">The same shell lays itself out for the screen it is on: a desktop, a tablet, a phone in your hand, or a TV across the room driven by a remote or a controller.</p>
+    </div>
+    <div class="sh-wrap sh-screens">
+      <figure class="sh-frame"><img src="/assets/images/shell/tv-home.webp" width="1600" height="900" loading="lazy" alt="The TV home with shelves of open apps and pinned apps, and remote hints along the bottom" /><figcaption>TV — shelves for the remote</figcaption></figure>
+      <figure class="sh-frame sh-phone"><img src="/assets/images/niri-phone-layouts.webp" width="829" height="915" loading="lazy" alt="Shani Shell laid out for a phone" /><figcaption>Phone — your hand, your thumb</figcaption></figure>
+      <figure class="sh-frame"><img src="/assets/images/shell/shortcuts.webp" width="1600" height="900" loading="lazy" alt="The keyboard shortcuts sheet listing every shortcut" /><figcaption>Desktop — every key in one sheet</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- keys for the first day -->
+  <section class="sh-section" id="keys" aria-labelledby="keys-title">
+    <div class="sh-wrap sh-narrow">
+      <h2 class="sh-h2" id="keys-title">Eight keys for the first day</h2>
+      <p class="sh-p"><kbd>Super</kbd> is the Windows or Command key. <kbd>Super</kbd> <kbd>Shift</kbd> <kbd>/</kbd> shows all the rest.</p>
+    </div>
+    <ul class="sh-wrap sh-keys">
+      <li><span class="sh-caps"><kbd>Super</kbd><kbd>Space</kbd></span>The launcher</li>
+      <li><span class="sh-caps"><kbd>Super</kbd><kbd>O</kbd></span>Every workspace</li>
+      <li><span class="sh-caps"><kbd>Alt</kbd><kbd>Tab</kbd></span>Switch windows</li>
+      <li><span class="sh-caps"><kbd>Super</kbd><kbd>E</kbd></span>Files</li>
+      <li><span class="sh-caps"><kbd>Super</kbd><kbd>A</kbd></span>Chronoa</li>
+      <li><span class="sh-caps"><kbd>Super</kbd><kbd>S</kbd></span>Lens</li>
+      <li><span class="sh-caps"><kbd>Super</kbd><kbd>,</kbd></span>The sidebar</li>
+      <li><span class="sh-caps"><kbd>Super</kbd><kbd>G</kbd></span>Game overlay</li>
+    </ul>
+  </section>
+
+  <!-- honest: what it does not do yet (the shell's README) -->
+  <section class="sh-section" id="not-yet" aria-labelledby="notyet-title">
+    <div class="sh-wrap sh-narrow">
+      <h2 class="sh-h2" id="notyet-title">What it does not do yet</h2>
+      <ul class="sh-honest">
+        <li><strong>Proven in a nested session, not yet on every machine.</strong> Wi-Fi edge cases, Bluetooth pairing, two screens, face and fingerprint sign-in, the camera and modem calls are tested against stand-ins.</li>
+        <li><strong>Translations are partial.</strong> Marathi and Hindi cover the main surfaces; newer windows still show in English.</li>
+        <li><strong>What the compositor cannot give yet:</strong> remote desktop through the portal, colour management, always on top.</li>
+        <li><strong>Not built:</strong> a browser and an office suite stay apps you install from Flathub.</li>
+      </ul>
+      <p class="sh-p sh-small">The full list lives in the shell's <a href="https://github.com/shani8dev/shani-shell#what-it-does-not-do-yet" target="_blank" rel="noopener">README</a>.</p>
+    </div>
+  </section>
+
+  <!-- get it -->
+  <section class="sh-section sh-get" id="get" aria-labelledby="get-title">
+    <div class="sh-wrap sh-narrow">
+      <h2 class="sh-h2" id="get-title">And this is the beginning</h2>
+      <p class="sh-p">Shani Shell is the desktop of the Shanios Niri edition, updated with the rest of the system — signed, installed in a spare slot, and one reboot away from the version before.</p>
+      <div class="sh-ctas">
+        <a class="sh-btn sh-btn-solid" href="https://downloads.shani.dev/">Download the Niri edition</a>
+        <a class="sh-btn sh-btn-line" href="https://github.com/shani8dev/shani-shell" target="_blank" rel="noopener">Read the source</a>
+        <a class="sh-btn sh-btn-line" href="https://t.me/shani8dev" target="_blank" rel="noopener">Join the community</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="/assets/images/about.svg" alt="Shanios" width="100" height="40" />
+          <p>The Immutable OS Platform</p>
+          <p style="font-size:0.78rem; opacity:0.55; margin-top:0.4rem;">Open Source · Zero Telemetry · No Ads · Built in India 🇮🇳 · Built for the World</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-group">
+            <h2>Shanios</h2>
+            <ul>
+              <li><a href="/#how">How It Works</a></li>
+              <li><a href="/#features">Features</a></li>
+              <li><a href="/#download">Download</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Shani Shell</h2>
+            <ul>
+              <li><a href="#tour">Tour</a></li>
+              <li><a href="#keys">Keys</a></li>
+              <li><a href="#not-yet">Not yet</a></li>
+              <li><a href="https://github.com/shani8dev/shani-shell" target="_blank" rel="noopener">Source</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Resources</h2>
+            <ul>
+              <li><a href="https://docs.shani.dev" target="_blank" rel="noopener">Documentation</a></li>
+              <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener">Telegram Community</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024–<span id="copyright-year"></span> Shrinivas Vishnu Kumbhar · Shanios · Open Source · Made in India 🇮🇳</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
