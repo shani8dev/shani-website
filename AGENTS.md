@@ -206,7 +206,7 @@ Brand CSS and related JS claims are the **opposite** here: this repo shares **no
 
 ## Garuda Cross-Reference Findings (added 2026-09-17)
 
-Based on a full scan of the garuda clones mapped against shani — **29 repos** (not 34; several user-listed names don't exist — see `../garuda-catalog.md` §Discrepancies). See `../garuda-mapping-analysis.md`, `../deep-analysis.md`, `../shani-catalog.md`, and `../garuda-catalog.md` for full details. garuda-ng (Angular component library) is the most directly comparable reference for the shared-web-code problem this repo faces.
+Based on a full scan of the garuda clones mapped against shani — **29 repos** (not 34; several user-listed names don't exist). garuda-ng (Angular component library) is the most directly comparable reference for the shared-web-code problem this repo faces.
 
 ### 🟡 HIGH: CI/CD gap (shared across ALL repos)
 
@@ -243,7 +243,7 @@ Based on a full scan of the garuda clones mapped against shani — **29 repos** 
 
 ### 🔍 Re-Scan Findings (2026-09-17)
 
-Re-scanned against `garuda-catalog.md` (29 repos, not 34) and `shani-catalog.md` (16 repos). **Confirmed mapping: `garuda-ng`** — it EXISTS in `garuda-clones/` as an Angular component library (TypeScript, Angular 22, Nx monorepo, pnpm, published as npm `@garudalinux/core`, themed variants catppuccin/dr460nized/vo1ded, its own AnalogJS/Vite docs site, GitHub Actions CI+CD, `renovate.json`, Git-Cliff changelog, GPL-3.0-or-later, v2.0.0 released 2026-08-08). It is the only garuda web-facing repo and the direct reference for the shared-web-code problem. Per this repo's AGENTS.md correction: shani-website is a **single-page marketing site with no `sw.js`, no brand CSS, no nav JS** — the shared-shaped files exist only in `shani-docs`/`shani-blog`.
+Re-scanned against the garuda (29 repos, not 34) and shani (16 repos) catalogs. **Confirmed mapping: `garuda-ng`** — it EXISTS in `garuda-clones/` as an Angular component library (TypeScript, Angular 22, Nx monorepo, pnpm, published as npm `@garudalinux/core`, themed variants catppuccin/dr460nized/vo1ded, its own AnalogJS/Vite docs site, GitHub Actions CI+CD, `renovate.json`, Git-Cliff changelog, GPL-3.0-or-later, v2.0.0 released 2026-08-08). It is the only garuda web-facing repo and the direct reference for the shared-web-code problem. Per this repo's AGENTS.md correction: shani-website is a **single-page marketing site with no `sw.js`, no brand CSS, no nav JS** — the shared-shaped files exist only in `shani-docs`/`shani-blog`.
 
 **New gaps from the garuda side:**
 1. **No component library or theme system** — `garuda-ng` ships a full Angular component library with three themed variants (catppuccin, dr460nized, vo1ded); shani-website is one hand-written `style.css` with no reusable components or theming.
@@ -261,7 +261,7 @@ Re-scanned against `garuda-catalog.md` (29 repos, not 34) and `shani-catalog.md`
 
 ### 📋 Implementation Roadmap (2026-09-17)
 
-Implementation priorities are per `../IMPLEMENTATION-ROADMAP.md` (master roadmap for the whole shani ecosystem).
+Priorities come from the 2026-09-17 ecosystem roadmap. The survey and roadmap files behind this section are no longer kept; the findings stand as recorded then.
 
 1. ~~**Commit `robots.txt` + `sitemap.xml` (P0, 5 min).**~~ **DONE — closed 2026-09-17.** Committed in `1608af6` (2026-08-29) and pushed; `https://shani.dev/robots.txt` and `/sitemap.xml` now serve real content (verified live fetch, not GitHub Pages' 404).
 
