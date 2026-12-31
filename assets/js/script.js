@@ -218,43 +218,38 @@ document.addEventListener('DOMContentLoaded', () => {
    *  — works on desktop (3D flip) and mobile (show/hide)
    * ==================================================== */
 
-  // Initialise: back faces must not intercept clicks at load
+  // One button per card that moves between the faces: "Learn More" on the
+  // front, "Show Less" on the back. The face that is turned away is inert,
+  // so neither its links nor the button can be reached by Tab while hidden,
+  // and the button you pressed is the one that closes the card again.
   document.querySelectorAll('.feature-card').forEach(card => {
-    const back = card.querySelector('.feature-card-back');
-    if (back) back.style.pointerEvents = 'none';
-  });
+    const front = card.querySelector('.feature-card-front');
+    const back  = card.querySelector('.feature-card-back');
+    const btn   = front && front.querySelector('.toggle-details');
+    if (!front || !back || !btn) return;
+    const backBtn = back.querySelector('.toggle-details');
+    const lessLabel = backBtn ? backBtn.textContent.trim() : 'Show Less';
+    const moreLabel = btn.textContent.trim();
+    if (backBtn) backBtn.remove();
+    back.style.pointerEvents = 'none';
+    back.inert = true;
+    btn.setAttribute('aria-expanded', 'false');
 
-    document.querySelectorAll('.toggle-details').forEach(button => {
-      button.addEventListener('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-
-        const card = this.closest('.feature-card');
-        if (!card) return;
-
-        const isFlipped = card.classList.contains('flipped');
-        card.classList.toggle('flipped');
-
-        const front = card.querySelector('.feature-card-front');
-        const back  = card.querySelector('.feature-card-back');
-        const allBtns = card.querySelectorAll('.toggle-details');
-
-        if (front && back) {
-          if (!isFlipped) {
-            // Now showing back
-            front.style.pointerEvents = 'none';
-            back.style.pointerEvents  = 'auto';
-            allBtns.forEach(btn => btn.setAttribute('aria-expanded', 'true'));
-          } else {
-            // Now showing front
-            front.style.pointerEvents = 'auto';
-            back.style.pointerEvents  = 'none';
-            back.scrollTop = 0;
-            allBtns.forEach(btn => btn.setAttribute('aria-expanded', 'false'));
-          }
-        }
-      });
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      e.stopPropagation();
+      const open = !card.classList.contains('flipped');
+      card.classList.toggle('flipped', open);
+      front.style.pointerEvents = open ? 'none' : 'auto';
+      back.style.pointerEvents  = open ? 'auto' : 'none';
+      back.inert = !open;
+      if (!open) back.scrollTop = 0;
+      (open ? back : front).append(btn);
+      btn.textContent = open ? lessLabel : moreLabel;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.focus({ preventScroll: true });
     });
+  });
 
     /* =====================================================
      *  SCROLL REVEAL

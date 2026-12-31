@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add("js")</script>
+
+  <meta name="description" content="Who builds Shanios and why, enterprise, OEM and partner options, the roadmap, and how to support the project." />
+  <meta name="author" content="Shrinivas Vishnu Kumbhar" />
+  <meta name="keywords" content="Shanios, Immutable Linux, atomic updates, blue-green deployment, AppArmor, Landlock, Secure Boot, TPM2, LUKS2 argon2id, GPG verified, Waydroid, Podman, reliable OS, secure Linux, enterprise Linux, OEM ready, made in India Linux, no telemetry Linux, hibernation Linux, gaming Linux, VR Linux" />
+  <meta name="robots" content="index, follow" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self'; connect-src 'self' https://downloads.shani.dev" />
+  <link rel="canonical" href="https://shani.dev/about/" />
+  <meta property="og:title" content="About, enterprise &amp; roadmap — Shanios" />
+  <meta property="og:description" content="Who builds Shanios and why, enterprise, OEM and partner options, the roadmap, and how to support the project." />
+  <meta property="og:image" content="https://shani.dev/assets/images/shanios-desktop-social.jpg" />
+  <meta property="og:url" content="https://shani.dev/about/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About, enterprise &amp; roadmap — Shanios" />
+  <meta name="twitter:description" content="Who builds Shanios and why, enterprise, OEM and partner options, the roadmap, and how to support the project." />
+  <meta name="twitter:image" content="https://shani.dev/assets/images/shanios-desktop-social.jpg" />
+  <script src="/assets/js/script.js?v=pages-20261231" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/android-chrome-192x192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/images/android-chrome-512x512.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png" />
+  <link rel="shortcut icon" href="/assets/images/favicon.ico" type="image/x-icon" />
+  <link rel="manifest" href="/assets/images/site.webmanifest" />
+  <meta name="theme-color" content="#1a102f" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=pages-20261231" />
+  <title>About, enterprise &amp; roadmap — Shanios</title>
+</head>
+<body>
+  <div class="top-blessing" aria-label="Blessing">|| श्री ||</div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="header">
+  <div class="container header-container">
+
+    <a href="/" class="logo" aria-label="Shanios Home">
+      <img src="/assets/images/logo.svg" alt="Shanios">
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span class="menu-icon"></span>
+    </button>
+
+    <nav class="nav" aria-label="Primary Navigation">
+      <ul class="nav-list">
+
+        <li>
+          <a href="/#how" class="nav-link">
+            <i class="fas fa-gears"></i> How It Works
+          </a>
+        </li>
+
+        <li>
+          <a href="/features/" class="nav-link">
+            <i class="fas fa-star"></i> Features
+          </a>
+        </li>
+
+        <li>
+          <a href="/#download" class="nav-link nav-download-cta">
+            <i class="fas fa-download"></i> Download Free
+          </a>
+        </li>
+
+        <!-- More dropdown -->
+        <li class="nav-dropdown">
+          <button class="nav-link nav-more-btn" aria-expanded="false" aria-haspopup="true">
+            <i class="fas fa-ellipsis"></i> More
+            <i class="fas fa-chevron-down nav-chevron"></i>
+          </button>
+          <ul class="nav-dropdown-menu" role="menu">
+            <li role="none"><a href="/#desktop" class="nav-dropdown-item" role="menuitem"><i class="fas fa-desktop"></i> Explore the Desktop</a></li>
+            <li role="none"><a href="/shell/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-layer-group"></i> Shani Shell tour</a></li>
+            <li role="none"><a href="/#usecases"  class="nav-dropdown-item" role="menuitem"><i class="fas fa-users"></i> Who It's For</a></li>
+            <li role="none"><a href="/features/#compare"   class="nav-dropdown-item" role="menuitem"><i class="fas fa-scale-balanced"></i> Compare</a></li>
+            <li role="none"><a href="/install/" class="nav-dropdown-item" role="menuitem"><i class="fas fa-screwdriver-wrench"></i> Install guide</a></li>
+            <li role="none"><a href="/#faq"       class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-question"></i> FAQ</a></li>
+            <li role="none"><a href="#enterprise" class="nav-dropdown-item" role="menuitem"><i class="fas fa-building"></i> Enterprise &amp; Vendors</a></li>
+            <li role="none"><a href="#roadmap"   class="nav-dropdown-item" role="menuitem"><i class="fas fa-road"></i> Roadmap</a></li>
+            <li role="none"><a href="#about"     class="nav-dropdown-item" role="menuitem"><i class="fas fa-circle-info"></i> About</a></li>
+            <li role="none"><a href="#support"   class="nav-dropdown-item" role="menuitem"><i class="fas fa-hand-holding-heart"></i> Support</a></li>
+          </ul>
+        </li>
+
+        <!-- External icon links -->
+        <li class="nav-divider-item"></li>
+
+        <li>
+          <a href="https://docs.shani.dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="Docs">
+            <i class="fas fa-book"></i>
+            <span class="nav-icon-label">Docs</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://wiki.shani.dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="Wiki">
+            <i class="fas fa-book-open"></i>
+            <span class="nav-icon-label">Wiki</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://github.com/shani8dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+            <span class="nav-icon-label">GitHub</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://t.me/shani8dev" target="_blank" rel="noopener"
+             class="nav-link nav-icon-link" aria-label="Community">
+            <i class="fab fa-telegram"></i>
+            <span class="nav-icon-label">Community</span>
+          </a>
+        </li>
+
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+  <main id="main-content">
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h1 class="page-eyebrow">About Shanios</h1>
+        <h2 class="section-title">About the Platform</h2>
+        <p class="section-intro">Why this OS exists, what it stands for, and the person behind it — so you know what you're installing and why it was built this way. Shanios is not the right tool for everyone — the <a href="/features/#compare">compare section</a> shows exactly where Bazzite, NixOS, and others genuinely win.</p>
+
+        <div class="about-grid">
+
+          <details class="about-card">
+            <summary>
+              <div class="about-icon"><i class="fas fa-lightbulb"></i></div>
+              <h3>Why Shanios Exists</h3>
+            </summary>
+            <p class="card-detail">Servers have stayed reliable for years by updating to a standby copy, verifying everything cryptographically, and rolling back instantly on failure. Desktop operating systems never did this — and users paid for it with reinstalls, broken updates, and wasted weekends. Shanios grew out of research at Shivaji University into exactly this gap. The result isn't just a better Linux distro — it's a platform architecture designed from first principles to be reliable, auditable, and independent at any scale. Rollback in one reboot, strong security out of the box, hibernation that just works — as defaults, not add-ons.</p>
+          </details>
+
+          <details class="about-card">
+            <summary>
+              <div class="about-icon"><i class="fab fa-github"></i></div>
+              <h3>Radical Transparency</h3>
+            </summary>
+            <p class="card-detail">Every build script, deploy tool, and signing workflow is public on <a href="https://github.com/shani8dev" target="_blank" rel="noopener">GitHub</a>. The GPG signing key is on public keyservers. You can verify the full supply chain yourself — end to end, without trusting anyone's word. Shanios is free software: free to use, study, modify, and share. See also: <a href="/#faq-open-source">Is it really open source?</a> in the FAQ.</p>
+          </details>
+
+          <details class="about-card made-in-india">
+            <summary>
+              <div class="about-icon"><i class="fas fa-flag"></i></div>
+              <h3>Built in India 🇮🇳</h3>
+            </summary>
+            <p class="card-detail">Shanios is built in India — with Indian-language support (Devanagari, Tamil, Telugu, and more) designed in from the start. Indian scripts render correctly on first boot without any extra packages. IBus multi-language input is pre-configured. This is an intentional first-class feature, reflecting a project built where users shouldn't have to do extra work to use their native scripts.</p>
+          </details>
+
+        </div>
+
+        <div class="about-connect-footer">
+          <div class="support-footer">
+            <div class="founder">
+              <div class="founder-header">
+                <i class="fas fa-code founder-icon"></i>
+                <div>
+                  <h3>Founder</h3>
+                  <span class="role">Founder · Lead Developer</span>
+                </div>
+              </div>
+              <div class="founder-name">
+                <i class="fas fa-user-astronaut"></i>
+                <strong>Shrinivas Vishnu Kumbhar</strong>
+              </div>
+              <p style="font-size:0.85rem; opacity:0.75; margin: 0.6rem 0 0.9rem; line-height:1.6;">Building an OS platform from India that competes globally — architecture-first, no shortcuts, no compromise. <strong>Your OS should be your most reliable tool, not a source of anxiety.</strong> Reliability and security shouldn't require expertise. Zero telemetry shouldn't require an opt-out. Atomic updates, instant rollback, cryptographic verification — all running on real hardware today. What's being built now is the platform layer: enterprise licensing, OEM programme, sovereign infrastructure. One developer, one country, one codebase that's already ahead of where most funded teams get to.</p>
+              <div class="founder-connect">
+                <a href="https://www.linkedin.com/in/Shrinivasvkumbhar/" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://github.com/Shrinivasvkumbhar" class="social-link github" target="_blank" rel="noopener" aria-label="GitHub Profile">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="mailto:librewish@gmail.com" class="social-link" style="background:rgba(255,127,80,0.12); color:var(--primary);" aria-label="Email">
+                  <i class="fas fa-envelope"></i> Contact
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="enterprise" class="section vendor-section">
+      <!-- anchor aliases so all existing nav/footer links still work -->
+      <span id="vendor" style="display:block; height:0; visibility:hidden;"></span>
+      <span id="vendor-contact" style="display:block; height:0; visibility:hidden;"></span>
+      <span id="enterprise-contact" style="display:block; height:0; visibility:hidden;"></span>
+      <div class="container">
+
+        <h2 class="section-title">Enterprise, OEM &amp; Partners</h2>
+        <p class="section-intro">The same architecture that keeps a developer's laptop reliable scales to a fleet of thousands. Shanios is open source and free for everyone — that is not in conflict with being a viable business, it is the foundation of it. Whether you're a PC manufacturer, IT department, school network, or regional reseller — the platform is the same. What changes is your update channel, your branding, and your SLA.</p>
+
+        <!-- GROUP 1: Platform capabilities -->
+        <h3 class="group-title">Platform Capabilities</h3>
+        <div class="opportunity-grid">
+
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-network-wired"></i></div>
+            <h3>Zero-Touch Fleet Deployment</h3>
+            <p>Every machine in a fleet pulls from the same GPG-signed image. No per-machine package drift. No "works on most of them" support calls. When a new image ships, every machine either runs it or rolls back automatically — with no manual intervention required.</p>
+          </div>
+
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-rotate-left"></i></div>
+            <h3>Rollback Without a Dispatch</h3>
+            <p>A bad update on a remote machine doesn't require on-site recovery. Boot-counting detects a failing OS copy and reverts automatically. For machines that do reach the desktop: one command, one reboot, previous state restored. No recovery USB. No reinstall. No on-site visit.</p>
+          </div>
+
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-microchip"></i></div>
+            <h3>OEM-Ready Out of the Box</h3>
+            <p>OEM Initial Setup wizard, Plymouth BGRT manufacturer logo, hardware-specific profiles, and pre-configured drivers for Intel, AMD, and NVIDIA — all included. Shanios ships as a complete, verified, deployable image. No per-model post-processing required.</p>
+          </div>
+
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-shield-halved"></i></div>
+            <h3>Security That Passes Audits</h3>
+            <p>Immutable root, 6 active Linux Security Modules, LUKS2 argon2id full-disk encryption, TPM2 auto-unlock, Secure Boot, Intel ME kernel modules blacklisted by default, and firewalld active from first boot. The attack surface is minimized by architecture — so it stays minimized regardless of what an end user does.</p>
+          </div>
+
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-lock"></i></div>
+            <h3>Cryptographic Trust Chain</h3>
+            <p>Images are GPG-signed before distribution. SHA256 checksums are verified before deployment. The signing key, build scripts, and deployment tooling are all public and auditable — independently, by anyone, at any time.</p>
+          </div>
+
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-satellite-dish"></i></div>
+            <h3>Private Update Channel <span style="font-size:0.75em; opacity:0.6; font-weight:400;">(In Development)</span></h3>
+            <p>Enterprise and OEM licensees will get a private, GPG-signed update channel — fully independent from the public community release. Stage updates for internal validation, roll out in batches, pin specific versions. Contact to discuss early access.</p>
+          </div>
+
+        </div>
+
+        <!-- GROUP 2: Why vendors should care -->
+        <h3 class="group-title">Why Vendors &amp; OEMs Should Care</h3>
+        <div class="feature-grid">
+
+          <article class="feature-card">
+            <div class="feature-card-front">
+              <i class="fas fa-indian-rupee-sign feature-icon"></i>
+              <h3>No Windows Licence Cost on Every Unit</h3>
+              <p class="feature-snippet">Every PC you ship with Windows carries a per-unit OEM licence cost that compresses your margin. Shanios has no per-unit cost — a direct margin advantage at any volume, in any market.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>OEM Windows licences typically cost $20–$60 per unit (or ₹2,500–₹6,000 in India) depending on tier and volume. That cost is either absorbed into your margin or passed to the customer — either way it is real money on every unit you ship.</p>
+                <p>Shanios has no per-unit licence cost. At any meaningful volume, the margin advantage compounds quickly — pass it to the customer as a price advantage, keep it as margin, or both.</p>
+                <p>A Shanios-based device needs no Microsoft account at setup, no OneDrive push, no Cortana, no pre-installed trial software. You control what ships, the first-boot wizard, and the defaults.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-front">
+              <i class="fas fa-headset feature-icon"></i>
+              <h3>Dramatically Lower Support Cost</h3>
+              <p class="feature-snippet">A broken OS update is the most common support call for PC vendors. On Shanios, the customer runs one command and reboots. No reimaging. No courier. No engineer visit.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>An in-warranty OS repair costs your service network 45–90 minutes of technician time plus handling and logistics. On Shanios: <code>sudo shani-deploy --rollback</code> restores the previous verified state in under a minute. If the machine can't boot, it reverts automatically — the customer may not even notice.</p>
+                <p>A vendor shipping 2,000 units/year with a 3% OS-related incident rate handles 60 incidents. At $30–$50 per incident, that's $1,800–$3,000/year in service cost that largely disappears — and that scales with volume.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-front">
+              <i class="fas fa-building-shield feature-icon"></i>
+              <h3>A Credible Answer to Data Sovereignty</h3>
+              <p class="feature-snippet">Zero telemetry from the OS. No foreign key escrow. Fully auditable open-source code. The OS collects nothing and sends nothing — verifiable by reading the source.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>Windows sends telemetry to Microsoft. ChromeOS sends data to Google. macOS sends data to Apple. Shanios sends nothing — zero telemetry, zero crash reports, zero analytics — verifiable by reading the public source code on GitHub.</p>
+                <p>LUKS2 full-disk encryption with TPM2 auto-unlock means encryption keys never leave the device. No Apple key escrow, no Microsoft BitLocker backup to a foreign server. The key stays on your customer's hardware.</p>
+                <p>The genuine differentiator: an open-source, auditable OS that collects zero data and has zero foreign key escrow — backed by a public codebase anyone can verify.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- GROUP 3: Revenue models -->
+        <h3 class="group-title">Revenue Models — What You Can Build</h3>
+        <div class="feature-grid">
+
+          <article class="feature-card accent-orange">
+            <div class="feature-card-front">
+              <i class="fas fa-store feature-icon"></i>
+              <h3>OEM Hardware Sales</h3>
+              <p class="feature-snippet">Ship Shanios pre-installed on laptops, desktops, or workstations. No per-unit licence cost, one-reboot recovery. Position on price against Windows OEMs and on capability against Chromebooks.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p><strong>What you ship:</strong> Commodity x86 hardware with your brand's custom first-boot experience — your logo via Plymouth BGRT, your OEM wizard, your defaults — at a lower price point than Windows hardware while keeping equal or better margin.</p>
+                <p><strong>Who buys it:</strong> Students and schools (price-sensitive), SME offices (browser, OnlyOffice, email), government procurement (open-source, auditable), cybercafés (immutable OS, resets after every user).</p>
+                <p><strong>Licensing structure:</strong> Flat annual rate covering your entire product line — not per unit. Your cost stays fixed regardless of how many units you ship.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+          <article class="feature-card accent-orange">
+            <div class="feature-card-front">
+              <i class="fas fa-network-wired feature-icon"></i>
+              <h3>Fleet Deployment &amp; Managed IT</h3>
+              <p class="feature-snippet">Sell Shanios-based fleet deployments to schools, SMEs, and corporates as a managed service. The OS architecture makes that service extremely low-effort to deliver — and therefore high-margin.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>Deploy identically-imaged machines at a customer site. Charge a monthly or annual per-device fee. OS updates roll back automatically if they fail — your SLA is backed by the platform architecture, not just your team's response time.</p>
+                <p>Managing 100 Windows desktops involves driver conflicts, patch management, AV renewals, and reimaging cycles. Managing 100 Shanios machines means pushing one verified image that either works or auto-reverts. Engineer-hours per device drop sharply.</p>
+                <p><strong>Schools specifically:</strong> A managed Shanios fleet means near-zero IT burden between semesters — no reimaging, no maintenance push.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+          <article class="feature-card accent-orange">
+            <div class="feature-card-front">
+              <i class="fas fa-file-contract feature-icon"></i>
+              <h3>Government &amp; Institutional Tenders</h3>
+              <p class="feature-snippet">Bid on government, public sector, and education tenders requiring an open-source, zero-telemetry, auditable OS. Requirements like these are tightening globally — Shanios is purpose-built to meet them.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>Governments, defence departments, public institutions, and universities worldwide are moving toward open-source, auditable OS platforms driven by data sovereignty and supply chain security requirements.</p>
+                <p><strong>In India specifically:</strong> Central and state governments, PSU banks, and public universities deploy hundreds of thousands of desktops annually. Shanios provides: Indian-origin open-source OS, zero foreign telemetry, LUKS2 encryption, Secure Boot, no foreign key escrow, and Indian-language support from day one.</p>
+                <p><strong>Near-term targets:</strong> State government computer labs, district court digitisation programmes, PSU bank branch terminal refresh cycles, and education ministry deployments.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-front">
+              <i class="fas fa-chalkboard-user feature-icon"></i>
+              <h3>Training &amp; Certification</h3>
+              <p class="feature-snippet">Package Shanios-based laptops for coding bootcamps and IT training institutes. A pre-configured, identical environment on every machine eliminates the "works on my setup" problem.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>Deploy one verified image across all machines. Every student has the exact same environment. A student who breaks something reboots. At the end of a batch, <code>sudo shani-deploy</code> across all machines brings every device to the latest clean state — no reimaging cycle, no technician weekend.</p>
+                <p>Pre-configured dev tooling — VS Code via Flatpak, Distrobox for any language runtime — makes Shanios a natural fit for developer training. Offer a hardware + OS + maintenance package at a fixed annual price.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-front">
+              <i class="fas fa-computer feature-icon"></i>
+              <h3>Cybercafé &amp; Shared Computing</h3>
+              <p class="feature-snippet">An immutable OS is the ideal shared computing platform. Users can't compromise it. No AV subscription, no reimaging cycle, no Windows licence per machine.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>The immutable root means a user cannot persistently modify the OS. A full OS reset is one command and one reboot. For a chain of 10 cafés with 20 machines each, the savings on Windows OEM licences alone are significant. Maintenance staff can focus on hardware rather than software cleanup.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card-front">
+              <i class="fas fa-handshake feature-icon"></i>
+              <h3>Reseller &amp; System Integration</h3>
+              <p class="feature-snippet">Become an authorised Shanios reseller or system integrator for your region. Local deployment, training, support, and customisation on top of a complete platform. No software development required.</p>
+              <button class="toggle-details btn-more" aria-expanded="false">Learn More</button>
+            </div>
+            <div class="feature-card-back">
+              <div class="feature-details">
+                <p>You do not need to build anything — deploy it, support it, and sell it. Buy hardware at volume, deploy Shanios under your brand, charge for support and maintenance.</p>
+                <p><strong>What you provide:</strong> Local sales, on-site deployment, first-line support, custom image configuration, and training for IT staff or end users.</p>
+                <p><strong>What Shanios handles:</strong> OS development, security patching, kernel maintenance, driver support, and update infrastructure — so your margins hold even as you scale.</p>
+              </div>
+              <button class="toggle-details btn-more" aria-expanded="true">Show Less</button>
+            </div>
+          </article>
+
+        </div>
+
+        <h3 class="group-title" style="margin-top:3rem;">One Platform, Many Products</h3>
+        <p style="text-align:center; max-width:46rem; margin:0 auto 1.5rem; opacity:0.75;">The desktop editions are on the downloads page today. Kiosk, console and server images are built from the same base and the same update system, and are available for pilots and partners on request.</p>
+        <div class="opportunity-grid">
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-laptop"></i></div>
+            <h3>Laptops &amp; Desktops</h3>
+            <p>GNOME, KDE Plasma and the Niri edition with Shani Shell, each a complete desktop with office, browser, media and graphics drivers ready at first boot. All three are on the downloads page.</p>
+          </div>
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-display"></i></div>
+            <h3>Kiosks &amp; Signage <small style="opacity:0.6; font-weight:500;">· on request</small></h3>
+            <p>A kiosk image that signs in by itself and opens Firefox full-screen. Its home folder lives in memory, so every restart starts clean: nothing a visitor did survives.</p>
+          </div>
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-gamepad"></i></div>
+            <h3>Game Consoles &amp; Handhelds <small style="opacity:0.6; font-weight:500;">· on request</small></h3>
+            <p>A console image that boots straight into Steam on Gamescope, with controller-first settings. Built for living-room PCs and handheld devices.</p>
+          </div>
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-server"></i></div>
+            <h3>Servers <small style="opacity:0.6; font-weight:500;">· on request</small></h3>
+            <p>A headless image with the same signed, two-copy updates and automatic rollback, for edge boxes and small servers that nobody should have to visit.</p>
+          </div>
+        </div>
+
+        <h3 class="group-title" style="margin-top:3rem;">How Releases Are Tested</h3>
+        <div class="opportunity-grid">
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-compact-disc"></i></div>
+            <h3>Installed the Way Users Install It</h3>
+            <p>Before a build becomes the stable release, a test gate installs it from its own ISO with the real installer, on UEFI firmware in a virtual machine, and checks that it boots.</p>
+          </div>
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-code-branch"></i></div>
+            <h3>Upgraded and Rolled Back</h3>
+            <p>The same gate upgrades to the new build from the current stable release, checks it again, and rolls back, so the path your users take is the path that was tested.</p>
+          </div>
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fas fa-lock"></i></div>
+            <h3>Encrypted Boots, Power Cuts</h3>
+            <p>The test harness also installs with full-disk encryption and unlocks the disk by tapping the on-screen keyboard. It recreates what a power cut leaves behind partway through an update, then boots it to check that the machine recovers.</p>
+          </div>
+          <div class="opportunity-card">
+            <div class="opp-icon"><i class="fab fa-github"></i></div>
+            <h3>All of It in the Open</h3>
+            <p>The harness and its results are public, so your engineers can run the same tests on your hardware before you ship a single unit.</p>
+            <a href="https://github.com/shani8dev/shani-testbed" target="_blank" rel="noopener">See the test harness on GitHub</a>
+          </div>
+        </div>
+
+        <!-- Combined contact -->
+        <div class="contact-cta-wrap" style="margin-top:3rem;">
+          <h3 style="text-align:center; margin-bottom:0.4rem;"><i class="fas fa-handshake"></i> Get in Touch</h3>
+          <p style="text-align:center; font-size:0.88rem; opacity:0.65; margin-bottom:1rem;">
+            OEM licensing · Fleet deployment · Government tenders · Reseller partnerships · Enterprise pricing · Pilot deployments
+          </p>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:1rem;">
+            <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:0.75rem; padding:1.25rem; text-align:center;">
+              <p style="font-size:0.82rem; font-weight:600; color:var(--primary); margin-bottom:0.4rem; text-transform:uppercase; letter-spacing:0.06em;">Partnerships &amp; Vendors</p>
+              <p style="font-size:0.82rem; opacity:0.7; line-height:1.5; margin-bottom:0;">OEM, fleet, government tenders, reseller — describe your company and what you're planning to build or deploy.</p>
+            </div>
+            <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:0.75rem; padding:1.25rem; text-align:center;">
+              <p style="font-size:0.82rem; font-weight:600; color:var(--primary); margin-bottom:0.4rem; text-transform:uppercase; letter-spacing:0.06em;">Enterprise &amp; OEM</p>
+              <p style="font-size:0.82rem; opacity:0.7; line-height:1.5; margin-bottom:0;">Describe your fleet size, use case, and what you need — private update channel, SLA, OEM customisation, compliance docs, or a pilot deployment.</p>
+            </div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-top:1.5rem;">
+            <a href="https://t.me/shrinivasvkumbhar" class="btn btn-primary" target="_blank" rel="noopener">
+              <i class="fab fa-telegram"></i> Message on Telegram
+            </a>
+            <a href="mailto:librewish@gmail.com?subject=Shani%20OS%20pilot&amp;body=Company%3A%0D%0AWhat%20you%20make%20or%20deploy%3A%0D%0ANumber%20of%20devices%3A%0D%0AHardware%20(models)%3A%0D%0AWhen%20you%20would%20like%20to%20start%3A%0D%0A" class="btn btn-secondary">
+              <i class="fas fa-flask"></i> Request a Pilot
+            </a>
+            <a href="mailto:librewish@gmail.com" class="btn btn-secondary">
+              <i class="fas fa-envelope"></i> Email Directly
+            </a>
+          </div>
+          <p style="text-align:center; font-size:0.78rem; opacity:0.45; margin-top:0.75rem;"><a href="mailto:librewish@gmail.com">librewish@gmail.com</a> · Community edition is always free.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="roadmap" class="section roadmap-section">
+      <div class="container">
+        <h2 class="section-title">Roadmap</h2>
+        <p class="section-intro">Where Shanios has been, where it is now, and where it is going. The hard architectural work is done. What follows is scaling it — infrastructure, enterprise, and a platform built to last decades. Built in public — every milestone tracked on GitHub.</p>
+
+        <div class="roadmap-grid">
+
+          <div class="roadmap-card">
+            <span class="roadmap-phase phase-done">✓ Shipped</span>
+            <h3>Foundation</h3>
+            <ul>
+              <li>Atomic blue-green Btrfs updates</li>
+              <li>GPG + SHA256 image verification</li>
+              <li>Immutable root with OverlayFS /etc</li>
+              <li>TPM2 auto-unlock + LUKS2 argon2id</li>
+              <li>6 Linux Security Modules</li>
+              <li>Intel ME kernel modules blacklisted by default</li>
+              <li>Hibernation auto-configured</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <span class="roadmap-phase phase-done">✓ Shipped</span>
+            <h3>User Experience</h3>
+            <ul>
+              <li>GNOME, KDE Plasma &amp; Niri editions</li>
+              <li>OEM Initial Setup wizard</li>
+              <li>Full gaming stack (KDE)</li>
+              <li>Waydroid Android layer pre-configured</li>
+              <li>All container runtimes with GUIs</li>
+              <li>Desktop update notifications</li>
+              <li>Script self-update mechanism</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <span class="roadmap-phase phase-done">✓ Shipped</span>
+            <h3>Developer Platform</h3>
+            <ul>
+              <li>Distrobox + Apptainer pre-configured</li>
+              <li>Podman + Flatpak + Snap + Nix + AppImage</li>
+              <li>Stable + latest update channels</li>
+              <li>Dry-run mode for all operations</li>
+              <li>rollback and cleanup flags, storage-info via shani-health</li>
+              <li>Power-failure safe deployment</li>
+              <li>R2 CDN + SourceForge mirror fallback</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <span class="roadmap-phase phase-active">▶ In Progress</span>
+            <h3>Enterprise Infrastructure</h3>
+            <ul>
+              <li>Fleet management tooling</li>
+              <li>Private update channel infrastructure</li>
+              <li>Controlled rollout scheduling</li>
+              <li>Compliance audit documentation</li>
+              <li>Enterprise support SLA framework</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <span class="roadmap-phase phase-next">→ Next Up</span>
+            <h3>Security &amp; Attestation</h3>
+            <ul>
+              <li>Remote attestation support</li>
+              <li>Measured boot integration</li>
+              <li>Reproducible build verification</li>
+              <li>SBOM (Software Bill of Materials — a machine-readable inventory of every package in an OS image, for auditing and CVE tracking)</li>
+              <li>CVE tracking dashboard</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <span class="roadmap-phase phase-future">◎ Planned</span>
+            <h3>Platform Expansion</h3>
+            <ul>
+              <li>ARM64 / Snapdragon X Elite support</li>
+              <li>Immutable server edition</li>
+              <li>Cloud image (AWS, GCP, Azure)</li>
+              <li>Installer CLI for headless deploy</li>
+              <li>OEM partner portal</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <span class="roadmap-phase phase-future">◎ With Funding</span>
+            <h3>Sovereign &amp; Global Platform</h3>
+            <ul>
+              <li>Self-hosted build infrastructure (no GitHub dependency)</li>
+              <li>Own global CDN, mirror network, and package signing servers</li>
+              <li>Independent update infrastructure for enterprise customers</li>
+              <li>Dedicated hardware test lab</li>
+              <li>Worldwide OEM licensing programme</li>
+              <li>Enterprise support organisation (24/7 SLA)</li>
+              <li>Certified hardware partner network</li>
+              <li>Government-grade compliance certifications (CC, FIPS)</li>
+              <li>Shanios Cloud — managed immutable infrastructure</li>
+              <li><em>Community edition remains free and open source — always. This roadmap scales the platform, not the licence.</em></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div style="margin-top:2.5rem; text-align:center;">
+          <a href="https://github.com/shani8dev" class="btn btn-secondary" target="_blank" rel="noopener">
+            <i class="fab fa-github"></i> Follow on GitHub
+          </a>
+          <p style="margin-top:0.75rem; font-size:0.82rem; opacity:0.5;">All development is public. Issues, PRs, and discussions are open.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section support-section">
+      <div class="container">
+        <h2 class="section-title">Support the Project</h2>
+        <p class="section-intro">Shanios is an independent, self-funded OS platform. Today's donations directly fund build servers, testing hardware, and development time. The roadmap — sovereign infrastructure, global OEM programme, enterprise support organisation — requires real resources. This is early-stage backing for something built to last.</p>
+
+        <!-- Donation — for community users -->
+        <div class="donate-hero">
+          <div class="donate-hero-text">
+            <i class="fas fa-heart donate-heart"></i>
+            <p>If Shanios saves you time, saves your team a reimaging, or just works the way software should — consider supporting the project. You're not keeping a project alive — you're backing the platform it's becoming.</p>
+          </div>
+          <div class="donate-buttons">
+            <a href="https://razorpay.me/@shanios" target="_blank" rel="noopener" class="btn-donate-big razorpay-big">
+              <i class="fas fa-indian-rupee-sign"></i> Donate via Razorpay
+            </a>
+            <a href="https://paypal.me/shrinivasvkumbhar" target="_blank" rel="noopener" class="btn-donate-big paypal-big">
+              <i class="fab fa-paypal"></i> Donate via PayPal
+            </a>
+          </div>
+        </div>
+
+        <!-- Other ways to help -->
+        <p class="support-other-label">Other ways to help</p>
+        <div class="support-grid">
+          <div class="support-card">
+            <div class="support-icon"><i class="fas fa-bullhorn"></i></div>
+            <h3>Spread the Word</h3>
+            <details class="card-expand">
+              <summary>Why it matters</summary>
+              <p class="card-detail">Star the project on GitHub, share it with admins and developers who are tired of reinstalling, or write about your experience. Word of mouth is how small open-source projects grow.</p>
+            </details>
+            <a href="https://github.com/shani8dev" class="btn btn-support secondary" target="_blank" rel="noopener">Star on GitHub</a>
+          </div>
+          <div class="support-card">
+            <div class="support-icon"><i class="fab fa-github"></i></div>
+            <h3>Contribute</h3>
+            <details class="card-expand">
+              <summary>How to contribute</summary>
+              <p class="card-detail">Report bugs, propose features, improve documentation, or contribute code. Whether you're a developer, tester, designer, or technical writer — every contribution matters.</p>
+            </details>
+            <a href="https://github.com/shani8dev" class="btn btn-support secondary" target="_blank" rel="noopener">Get Involved</a>
+          </div>
+          <div class="support-card">
+            <div class="support-icon"><i class="fab fa-telegram"></i></div>
+            <h3>Join the Community</h3>
+            <details class="card-expand">
+              <summary>What's in the community</summary>
+              <p class="card-detail">Real-time support, announcements, tips, and discussion on Telegram. Fast responses, active community.</p>
+            </details>
+            <a href="https://t.me/shani8dev" class="btn btn-support tertiary" target="_blank" rel="noopener">Join Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <!-- ===== FAB GROUP ===== -->
+  <!-- One Downloads button for every edition (three edition buttons crowded the
+       corner): a plain link without JavaScript; with it, a small list. -->
+  <div class="fbtn-group" aria-label="Quick actions">
+    <div class="fbtn-downloads">
+      <ul class="fbtn-menu" id="fbtn-menu" hidden>
+        <li><a href="https://downloads.shani.dev/#niri"><span class="fbtn-menu-name">Niri</span><span class="fbtn-menu-note">Shani Shell</span></a></li>
+        <li><a href="https://downloads.shani.dev/#plasma"><span class="fbtn-menu-name">KDE Plasma</span><span class="fbtn-menu-note">Saturn looks</span></a></li>
+        <li><a href="https://downloads.shani.dev/#gnome"><span class="fbtn-menu-name">GNOME</span><span class="fbtn-menu-note">Classic and simple</span></a></li>
+      </ul>
+      <a href="https://downloads.shani.dev/" class="fbtn fbtn-download" aria-controls="fbtn-menu">
+        <i class="fas fa-cloud-arrow-down" aria-hidden="true"></i>
+        <span class="fbtn-label">Downloads</span>
+      </a>
+    </div>
+    <a href="#main-content" class="fbtn fbtn-top" aria-label="Back to top">
+      <i class="fas fa-arrow-up" aria-hidden="true"></i>
+      <span class="fbtn-label">Top</span>
+    </a>
+  </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="/assets/images/about.svg" alt="Shanios" width="100" height="40" />
+          <p>The Immutable OS Platform</p>
+          <p style="font-size:0.78rem; opacity:0.55; margin-top:0.4rem;">Open Source · Zero Telemetry · No Ads · Built in India 🇮🇳 · Built for the World</p>
+          <p style="font-size:0.78rem; opacity:0.4; margin-top:0.25rem; font-family: serif;">भारत में बनाया गया · स्वतंत्र और मुक्त स्रोत</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-group">
+            <h2>Get Started</h2>
+            <ul>
+              <li><a href="/#usecases">Who It's For</a></li>
+              <li><a href="/#how">How It Works</a></li>
+              <li><a href="/features/">Features</a></li>
+              <li><a href="/features/#compare">Compare</a></li>
+              <li><a href="/#download">Download</a></li>
+              <li><a href="/install/">Install guide</a></li>
+              <li><a href="/shell/">Shani Shell tour</a></li>
+              <li><a href="/#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Platform</h2>
+            <ul>
+              <li><a href="mailto:librewish@gmail.com">Email</a></li>
+              <li><a href="#enterprise">Enterprise / OEM &amp; Vendors</a></li>
+              <li><a href="#roadmap">Roadmap</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#support">Support</a></li>
+            </ul>
+          </div>
+          <div class="footer-group">
+            <h2>Resources</h2>
+            <ul>
+              <li><a href="https://github.com/shani8dev" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://docs.shani.dev" target="_blank" rel="noopener">Documentation</a></li>
+              <li><a href="https://t.me/shani8dev" target="_blank" rel="noopener">Telegram Community</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024–<span id="copyright-year"></span> Shrinivas Vishnu Kumbhar · Shanios · Open Source · Made in India 🇮🇳</p>
+        <p style="margin-top:0.35rem; font-size:0.78rem; opacity:0.55;">Community edition is and will always be free. No ads, no tracking, no telemetry.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

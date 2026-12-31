@@ -19,6 +19,6 @@ jobs:
     with:
       allow-hosts: "cdnjs.cloudflare.com,fonts.googleapis.com,fonts.gstatic.com"
       offline: false
-      crawl: 0        # one page: its sitemap lists only /, and a crawl of nothing FAILs
+      crawl: 10       # the pages the homepage links to: /features/, /install/, /about/, /shell/
       budget-cls: 0.1
       ignore: ""

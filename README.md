@@ -4,7 +4,11 @@ Marketing site for Shanios — served at [shani.dev](https://shani.dev).
 
 ## Structure
 
-- `index.html` — single-page landing with feature overview, download links, and comparison table
+- `index.html` — the homepage: the desktop, the problems it solves, who it is for, how updates work, the downloads and the FAQ
+- `features/` — every feature and the comparison with Windows, macOS and other Linux systems
+- `install/` — the five install steps and the full installation guide
+- `about/` — about, enterprise / OEM, the roadmap and support
+- `shell/` — the Shani Shell tour (its own look: `assets/css/shell.css`, `assets/js/shell.js`)
 - `assets/css/` — stylesheets
 - `assets/js/script.js` — interactive behaviour (version display, mobile nav, counters)
 - `ads.txt` — removed (site contains no advertising)
@@ -16,8 +20,8 @@ Marketing site for Shanios — served at [shani.dev](https://shani.dev).
 
 ## Local Development
 
-Open `index.html` in a browser directly for quick previews, or serve the directory
-for accurate path resolution:
+Serve the directory (the pages use root-relative `/assets/...` paths, so opening a
+file directly will not find them):
 
 ```bash
 # Python 3
@@ -33,10 +37,11 @@ Then open `http://localhost:8000` in your browser.
 
 ```
 shani-website/
-  index.html            # Main landing page
+  index.html            # The homepage
+  features/ install/ about/ shell/   # one index.html each
   CNAME                 # shani.dev (custom domain for GitHub Pages)
   robots.txt            # Allows all crawlers; points to sitemap
-  sitemap.xml           # Auto-maintained single-page sitemap
+  sitemap.xml           # Every page, kept by hand
   SECURITY.md           # Security policy
   renovate.json         # Dependency update config
   README.md
@@ -55,7 +60,13 @@ shani-website/
 
 ## Editing Content
 
-- Feature descriptions, download links, and comparison data live in `index.html`.
+- Each page is plain HTML with its own copy of the header and footer (no build
+  step): a nav or footer change goes into every `index.html`.
+- Feature descriptions and the comparison live in `features/index.html`; download
+  links in `index.html`'s `#download`; the FAQ (and its `FAQPage` JSON-LD) in `index.html`.
+- Old one-page links (`shani.dev/#compare`) still work: a small script at the top
+  of `index.html` sends each moved section's id on to its page. A new id on an
+  inner page that people may link to belongs in that list.
 - Styling changes go in `assets/css/`.
 - Interactive behaviour (mobile nav and counters) lives in `assets/js/script.js`.
 

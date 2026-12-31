@@ -114,8 +114,8 @@ python3 -m http.server 8000
 # silently tolerates):
 python3 -c "
 import html5lib, pathlib
-for f in pathlib.Path('.').glob('*.html'):
-    html5lib.parse(f.read_text(), strict=True)
+for f in pathlib.Path('.').rglob('*.html'):
+    html5lib.HTMLParser(strict=True).parse(f.read_bytes())
 print('all pages parse strict')
 "
 
@@ -198,7 +198,7 @@ source alone.
 
 ## Cross-repo impact — check before calling a fix complete
 
-Brand CSS and related JS claims are the **opposite** here: this repo shares **no** `sw.js`, brand CSS, or nav/content-fetch JS with the other web repos (audit-verified 2026-09-17). This is a single-page marketing site; the "shared files across four web repos" concern does not apply — updates to those files in `shani-docs`/`shani-blog` do NOT need to be mirrored here. The downloads page at `downloads.shani.dev` uses the published ISO release pointers.
+Brand CSS and related JS claims are the **opposite** here: this repo shares **no** `sw.js`, brand CSS, or nav/content-fetch JS with the other web repos (audit-verified 2026-09-17). This is a small multi-page marketing site (`/`, `/features/`, `/install/`, `/about/`, `/shell/`, each with its own copy of the header and footer — see README); the "shared files across four web repos" concern does not apply — updates to those files in `shani-docs`/`shani-blog` do NOT need to be mirrored here. The downloads page at `downloads.shani.dev` uses the published ISO release pointers.
 
 ## Where things are documented
 
