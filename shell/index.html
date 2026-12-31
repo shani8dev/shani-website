@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="/assets/css/style.css?v=brands-20261205" />
   <link rel="stylesheet" href="/assets/css/shell.css?v=20261231" />
   <script src="/assets/js/script.js?v=brands-20261205" defer></script>
-  <script src="/assets/js/shell.js?v=20261231" defer></script>
+  <script src="/assets/js/shell.js?v=20261231b" defer></script>
   <title>Shani Shell — a whole desktop from one shell | Shanios</title>
 </head>
 <body class="shell-page">
@@ -134,7 +134,7 @@
         </div>
       </div>
       <figure class="sh-frame">
-        <img src="/assets/images/shell/settings.webp" width="1600" height="900" loading="lazy"
+        <img src="/assets/images/shell/settings.webp" width="1397" height="850" loading="lazy"
              alt="Settings, Personalisation: wallpaper picks for the dark and light styles, a folder for a changing wallpaper, and the desktop clock" />
       </figure>
     </div>
@@ -170,7 +170,7 @@
             <h3>One launcher for everything</h3>
             <p>Apps, files, settings, emoji, clipboard history and sums from <kbd>Super</kbd> <kbd>Space</kbd>. Ask it something no app answers and it offers to ask Chronoa or the web.</p>
           </div>
-          <figure class="sh-frame"><img src="/assets/images/shell/launcher.webp" width="1600" height="900" loading="lazy" alt="The launcher answering 'why is my laptop slow' with Ask Chronoa and a web search" /></figure>
+          <figure class="sh-frame"><img src="/assets/images/shell/launcher.webp" width="1190" height="475" loading="lazy" alt="The launcher answering 'why is my laptop slow' with Ask Chronoa and a web search" /></figure>
         </li>
 
         <li class="sh-item">
@@ -224,7 +224,7 @@
             <h3>Everything, one click away</h3>
             <p>Wi-Fi, sound, brightness, power and screen capture in the sidebar, <kbd>Super</kbd> <kbd>,</kbd> — and each status icon in the bar opens straight to its own control.</p>
           </div>
-          <figure class="sh-frame"><img src="/assets/images/shell/sidebar.webp" width="1600" height="900" loading="lazy" alt="The sidebar with Wi-Fi networks, volume, brightness and power controls" /></figure>
+          <figure class="sh-frame sh-portrait"><img src="/assets/images/shell/sidebar.webp" width="820" height="1080" loading="lazy" alt="The sidebar with volume and brightness, quick tiles, notes, a month calendar and the music player" /></figure>
         </li>
 
         <li class="sh-item">
@@ -233,7 +233,7 @@
             <h3>Files</h3>
             <p>Every picture, document and download one click away, your phone and drives in the side bar, servers and cloud folders beside them.</p>
           </div>
-          <figure class="sh-frame"><img src="/assets/images/shell/files.webp" width="1600" height="900" loading="lazy" alt="Files showing the Pictures folder, with places, devices and cloud folders in the side bar" /></figure>
+          <figure class="sh-frame"><img src="/assets/images/shell/files.webp" width="1372" height="960" loading="lazy" alt="Files showing the Pictures folder, with places, devices and cloud folders in the side bar" /></figure>
         </li>
 
         <li class="sh-item">
@@ -242,7 +242,7 @@
             <h3>Calendar</h3>
             <p>Month, week, day and agenda, your online calendars beside your own, time zones a click apart — and the coming week in the bar.</p>
           </div>
-          <figure class="sh-frame"><img src="/assets/images/shell/calendar.webp" width="1600" height="900" loading="lazy" alt="The Calendar's December month view with today selected" /></figure>
+          <figure class="sh-frame"><img src="/assets/images/shell/calendar.webp" width="1372" height="960" loading="lazy" alt="The Calendar's December month view with today selected" /></figure>
         </li>
 
         <li class="sh-item">
@@ -252,7 +252,7 @@
             <p>Solitaire and Minesweeper of its own. In any game, <kbd>Super</kbd> <kbd>G</kbd> brings the time, the music, the volume and Do not disturb over it, without leaving.</p>
           </div>
           <figure class="sh-frame sh-stack">
-            <img src="/assets/images/shell/games-solitaire.webp" width="1600" height="900" loading="lazy" alt="Solitaire dealt in the Games app" />
+            <img src="/assets/images/shell/games-solitaire.webp" width="1372" height="720" loading="lazy" alt="Solitaire dealt in the Games app" />
             <img src="/assets/images/shell/game-overlay.webp" width="1600" height="900" loading="lazy" alt="The game overlay over a full-screen game, with the clock, music controls, volume and Do not disturb" />
           </figure>
         </li>
@@ -272,7 +272,7 @@
             <h3>Emergency</h3>
             <p>Your country's emergency numbers, the people to call and your medical details — on the lock screen too, without unlocking.</p>
           </div>
-          <figure class="sh-frame"><img src="/assets/images/shell/emergency.webp" width="1600" height="900" loading="lazy" alt="The Emergency window with numbers for India, two contacts and medical information" /></figure>
+          <figure class="sh-frame"><img src="/assets/images/shell/emergency.webp" width="1372" height="560" loading="lazy" alt="The Emergency window with numbers for India, two contacts and medical information" /></figure>
         </li>
 
         <li class="sh-item">
@@ -355,6 +355,14 @@
     </div>
   </section>
 
+  <!-- a picture at full size: any framed picture opens here (assets/js/shell.js) -->
+  <dialog class="sh-zoom" id="sh-zoom" closedby="any" aria-labelledby="sh-zoom-cap">
+    <div class="sh-zoom-bar">
+      <p class="sh-zoom-cap" id="sh-zoom-cap">Picture at full size</p>
+      <form method="dialog"><button class="sh-zoom-close" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button></form>
+    </div>
+    <img alt="" />
+  </dialog>
 </main>
 
   <footer class="footer">

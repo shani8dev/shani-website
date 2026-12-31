@@ -15,7 +15,7 @@
 
 .shell-page main a:not(.sh-btn) { color: var(--accent); }
 
-.sh-wrap { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
+.sh-wrap { width: min(1240px, 100% - 2.5rem); margin-inline: auto; }
 .sh-narrow { width: min(760px, 100% - 2.5rem); text-align: center; }
 
 /* ---- hero ---- */
@@ -169,6 +169,58 @@
   background: #000;
 }
 .sh-stack { display: grid; gap: 0.55rem; }
+/* tall pictures (the sidebar) stay a column's width, not a page's height */
+.sh-portrait { width: min(100%, 440px); justify-self: center; }
+
+/* ---- full-size pictures: each framed picture is a button that opens
+   it in a light-dismiss dialog ---- */
+.sh-zoomable {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  border-radius: 8px;
+}
+.sh-zoomable:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.sh-zoom {
+  margin: auto;
+  max-width: min(96vw, 1920px);
+  max-height: 94vh;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.sh-zoom:modal { overscroll-behavior: contain; }
+.sh-zoom::backdrop {
+  background: rgb(5 3 10 / 0.82);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.sh-zoom-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0.6rem 0.5rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.sh-zoom-cap { flex: 1; margin: 0; font-size: 0.85rem; color: var(--dim); }
+.sh-zoom img { display: block; max-width: min(96vw, 1920px); max-height: calc(94vh - 3.4rem); width: auto; height: auto; margin-inline: auto; }
+.sh-zoom-close {
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.08);
+  color: var(--ink);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.sh-zoom-close:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 /* ---- the tour: numbered rows, copy beside the picture ---- */
 .sh-kicker {
@@ -185,12 +237,13 @@
 .sh-tour-list { list-style: none; margin-top: 1rem; }
 .sh-item {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
   gap: 3rem;
   align-items: center;
   padding: 3rem 0;
   border-bottom: 1px solid var(--line);
 }
+.sh-item:nth-child(even) { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
 .sh-item:nth-child(even) .sh-item-copy { order: 2; }
 .sh-num {
   font-family: ui-monospace, "JetBrains Mono", monospace;
